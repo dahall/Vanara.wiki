@@ -1,0 +1,35 @@
+# SafeMemoryHandleExt(*TMem*) Constructor (IntPtr[])
+ 
+
+Allocates from unmanaged memory to represent an array of pointers and marshals the unmanaged pointers (IntPtr) to the native array equivalent.
+
+**Namespace:**&nbsp;<a href="N_Vanara_InteropServices">Vanara.InteropServices</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected SafeMemoryHandleExt(
+	IntPtr[] values
+)
+```
+
+**VB**<br />
+``` VB
+Protected Sub New ( 
+	values As IntPtr()
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>values</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5he14kz8" target="_blank">System.IntPtr</a>[]<br />Array of unmanaged pointers</dd></dl>
+
+#### Return Value
+Type: <br />SafeMemoryHandleExt object to an native (unmanaged) array of pointers
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_InteropServices_SafeMemoryHandleExt_1">SafeMemoryHandleExt(TMem) Class</a><br /><a href="Overload_Vanara_InteropServices_SafeMemoryHandleExt_1__ctor">SafeMemoryHandleExt(TMem) Overload</a><br /><a href="N_Vanara_InteropServices">Vanara.InteropServices Namespace</a><br />

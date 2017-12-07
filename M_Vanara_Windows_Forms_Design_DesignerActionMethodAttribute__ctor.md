@@ -1,0 +1,34 @@
+# DesignerActionMethodAttribute Constructor 
+ 
+
+Initializes a new instance of the <a href="T_Vanara_Windows_Forms_Design_DesignerActionMethodAttribute">DesignerActionMethodAttribute</a> class
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Design">Vanara.Windows.Forms.Design</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public DesignerActionMethodAttribute(
+	string displayName,
+	int displayOrder = 0
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub New ( 
+	displayName As String,
+	Optional displayOrder As Integer = 0
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>displayName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="displayName"/> documentation for "M:Vanara.Windows.Forms.Design.DesignerActionMethodAttribute.#ctor(System.String,System.Int32)"\]</dd><dt>displayOrder (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="displayOrder"/> documentation for "M:Vanara.Windows.Forms.Design.DesignerActionMethodAttribute.#ctor(System.String,System.Int32)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_Design_DesignerActionMethodAttribute">DesignerActionMethodAttribute Class</a><br /><a href="N_Vanara_Windows_Forms_Design">Vanara.Windows.Forms.Design Namespace</a><br />

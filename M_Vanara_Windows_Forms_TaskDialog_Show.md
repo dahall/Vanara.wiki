@@ -1,0 +1,44 @@
+# TaskDialog.Show Method (String, String, String, TaskDialogCommonButtons, TaskDialogIcon)
+ 
+
+Displays a task dialog with the specified main instruction, content, caption, buttons, and icon.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static int Show(
+	string mainInstruction,
+	string content = null,
+	string caption = "",
+	TaskDialogCommonButtons buttons = TaskDialogCommonButtons.Ok,
+	TaskDialogIcon icon = TaskDialogIcon.None
+)
+```
+
+**VB**<br />
+``` VB
+Public Shared Function Show ( 
+	mainInstruction As String,
+	Optional content As String = Nothing,
+	Optional caption As String = "",
+	Optional buttons As TaskDialogCommonButtons = TaskDialogCommonButtons.Ok,
+	Optional icon As TaskDialogIcon = TaskDialogIcon.None
+) As Integer
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/TaskDialog.cs" title="View the source code">View Source</a><br />
+
+#### Parameters
+&nbsp;<dl><dt>mainInstruction</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The text to display as the main instruction.</dd><dt>content (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The text to show as content below the main instruction. Value can be `null`.</dd><dt>caption (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The text to display in the title bar.</dd><dt>buttons (Optional)</dt><dd>Type: <a href="T_Vanara_Windows_Forms_TaskDialogCommonButtons">Vanara.Windows.Forms.TaskDialogCommonButtons</a><br />One or more of the <a href="T_Vanara_Windows_Forms_TaskDialogCommonButtons">TaskDialogCommonButtons</a> values that specifies which buttons to display in the task dialog.</dd><dt>icon (Optional)</dt><dd>Type: <a href="T_Vanara_Windows_Forms_TaskDialogIcon">Vanara.Windows.Forms.TaskDialogIcon</a><br />One of the <a href="T_Vanara_Windows_Forms_TaskDialogIcon">TaskDialogIcon</a> values that specifies which icon to display in the task dialog.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />One of the <a href="http://msdn2.microsoft.com/en-us/library/5ahe29t9" target="_blank">DialogResult</a> values.
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_TaskDialog">TaskDialog Class</a><br /><a href="Overload_Vanara_Windows_Forms_TaskDialog_Show">Show Overload</a><br /><a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms Namespace</a><br />

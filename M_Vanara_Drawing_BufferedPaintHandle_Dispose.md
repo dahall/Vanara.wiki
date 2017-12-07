@@ -1,0 +1,32 @@
+# BufferedPaintHandle.Dispose Method (Boolean)
+ 
+
+Releases the unmanaged resources used by the <a href="T_Vanara_Drawing_BufferedPaintHandle">BufferedPaintHandle</a> and optionally releases the managed resources
+
+**Namespace:**&nbsp;<a href="N_Vanara_Drawing">Vanara.Drawing</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected override void Dispose(
+	bool disposing
+)
+```
+
+**VB**<br />
+``` VB
+Protected Overrides Sub Dispose ( 
+	disposing As Boolean
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>disposing</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />True to release both managed and unmanaged resources; false to release only unmanaged resources</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Drawing_BufferedPaintHandle">BufferedPaintHandle Class</a><br /><a href="Overload_Vanara_Drawing_BufferedPaintHandle_Dispose">Dispose Overload</a><br /><a href="N_Vanara_Drawing">Vanara.Drawing Namespace</a><br />

@@ -1,0 +1,30 @@
+# TaskDialog.Result Property 
+ 
+
+Gets the full set of results for the last showing of the <a href="T_Vanara_Windows_Forms_TaskDialog">TaskDialog</a>.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public TaskDialog.TaskDialogResult Result { get; }
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly Property Result As TaskDialog.TaskDialogResult
+	Get
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/TaskDialog.cs" title="View the source code">View Source</a><br />
+
+#### Property Value
+Type: <a href="T_Vanara_Windows_Forms_TaskDialog_TaskDialogResult">TaskDialog.TaskDialogResult</a><br />The result set.
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_TaskDialog">TaskDialog Class</a><br /><a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms Namespace</a><br />

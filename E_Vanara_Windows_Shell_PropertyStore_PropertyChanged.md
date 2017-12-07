@@ -1,0 +1,29 @@
+# PropertyStore.PropertyChanged Event
+ 
+
+\[Missing <summary> documentation for "E:Vanara.Windows.Shell.PropertyStore.PropertyChanged"\]
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public event EventHandler PropertyChanged
+```
+
+**VB**<br />
+``` VB
+Public Event PropertyChanged As EventHandler
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/PropertyStore.cs" title="View the source code">View Source</a><br />
+
+#### Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/xhb70ccc" target="_blank">System.EventHandler</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Shell_PropertyStore">PropertyStore Class</a><br /><a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell Namespace</a><br />

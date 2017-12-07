@@ -1,0 +1,31 @@
+# CustomComboBox.DropSize Property 
+ 
+
+Gets or sets the size of the drop-down area.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public Size DropSize { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property DropSize As Size
+	Get
+	Set
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CustomComboBox.cs" title="View the source code">View Source</a><br />
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/bfwt6fe5" target="_blank">Size</a><br />The size of the drop-down area.
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_CustomComboBox">CustomComboBox Class</a><br /><a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms Namespace</a><br />

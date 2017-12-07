@@ -1,0 +1,30 @@
+# DesignerActionMethodAttribute.Condition Property 
+ 
+
+\[Missing <summary> documentation for "P:Vanara.Windows.Forms.Design.DesignerActionMethodAttribute.Condition"\]
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Design">Vanara.Windows.Forms.Design</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public string Condition { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property Condition As String
+	Get
+	Set
+```
+
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_Design_DesignerActionMethodAttribute">DesignerActionMethodAttribute Class</a><br /><a href="N_Vanara_Windows_Forms_Design">Vanara.Windows.Forms.Design Namespace</a><br />

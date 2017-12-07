@@ -1,0 +1,31 @@
+# TaskDialog.ExpandedControlText Property 
+ 
+
+The string to be used to label the button for collapsing the expanded information. This member is ignored when the ExpandedInformation member is null. If this member is null and the CollapsedControlText is specified, then the CollapsedControlText value will be used for this member as well.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public string ExpandedControlText { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property ExpandedControlText As String
+	Get
+	Set
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/TaskDialog.cs" title="View the source code">View Source</a><br />
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_TaskDialog">TaskDialog Class</a><br /><a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms Namespace</a><br />

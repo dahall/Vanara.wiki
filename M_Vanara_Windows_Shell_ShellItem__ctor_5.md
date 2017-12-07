@@ -1,0 +1,35 @@
+# ShellItem Constructor (ShellItem, Shell32.PIDL)
+ 
+
+Initializes a new instance of the <a href="T_Vanara_Windows_Shell_ShellItem">ShellItem</a> class.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public ShellItem(
+	ShellItem parent,
+	PIDL pidl
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub New ( 
+	parent As ShellItem,
+	pidl As PIDL
+)
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Shell/ShellItem.cs" title="View the source code">View Source</a><br />
+
+#### Parameters
+&nbsp;<dl><dt>parent</dt><dd>Type: <a href="T_Vanara_Windows_Shell_ShellItem">Vanara.Windows.Shell.ShellItem</a><br />The parent Shell item.</dd><dt>pidl</dt><dd>Type: PIDL<br />The ID List of the child.</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Shell_ShellItem">ShellItem Class</a><br /><a href="Overload_Vanara_Windows_Shell_ShellItem__ctor">ShellItem Overload</a><br /><a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell Namespace</a><br />

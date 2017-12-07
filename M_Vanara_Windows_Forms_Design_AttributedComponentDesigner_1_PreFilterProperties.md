@@ -1,0 +1,32 @@
+# AttributedComponentDesigner(*TComponent*).PreFilterProperties Method 
+ 
+
+\[Missing <summary> documentation for "M:Vanara.Windows.Forms.Design.AttributedComponentDesigner`1.PreFilterProperties(System.Collections.IDictionary)"\]
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Design">Vanara.Windows.Forms.Design</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected override void PreFilterProperties(
+	IDictionary properties
+)
+```
+
+**VB**<br />
+``` VB
+Protected Overrides Sub PreFilterProperties ( 
+	properties As IDictionary
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>properties</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9dhwsays" target="_blank">System.Collections.IDictionary</a><br />\[Missing <param name="properties"/> documentation for "M:Vanara.Windows.Forms.Design.AttributedComponentDesigner`1.PreFilterProperties(System.Collections.IDictionary)"\]</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_Design_AttributedComponentDesigner_1">AttributedComponentDesigner(TComponent) Class</a><br /><a href="N_Vanara_Windows_Forms_Design">Vanara.Windows.Forms.Design Namespace</a><br />

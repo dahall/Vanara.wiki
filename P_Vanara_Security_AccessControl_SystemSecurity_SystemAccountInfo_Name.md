@@ -1,0 +1,30 @@
+# SystemSecurity.SystemAccountInfo.Name Property 
+ 
+
+Gets the corresponding lookup name.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Security_AccessControl">Vanara.Security.AccessControl</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public string Name { get; }
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly Property Name As String
+	Get
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/Security/AccessControl/SystemSecurity.cs" title="View the source code">View Source</a><br />
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Security_AccessControl_SystemSecurity_SystemAccountInfo">SystemSecurity.SystemAccountInfo Class</a><br /><a href="N_Vanara_Security_AccessControl">Vanara.Security.AccessControl Namespace</a><br />

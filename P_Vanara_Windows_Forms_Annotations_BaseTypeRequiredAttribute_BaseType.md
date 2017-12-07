@@ -1,0 +1,29 @@
+# BaseTypeRequiredAttribute.BaseType Property 
+ 
+
+\[Missing <summary> documentation for "P:Vanara.Windows.Forms.Annotations.BaseTypeRequiredAttribute.BaseType"\]
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Annotations">Vanara.Windows.Forms.Annotations</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public Type BaseType { get; }
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly Property BaseType As Type
+	Get
+```
+
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/42892f65" target="_blank">Type</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_Annotations_BaseTypeRequiredAttribute">BaseTypeRequiredAttribute Class</a><br /><a href="N_Vanara_Windows_Forms_Annotations">Vanara.Windows.Forms.Annotations Namespace</a><br />

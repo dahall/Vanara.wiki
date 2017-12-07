@@ -1,0 +1,37 @@
+# StrPtrUni.Assign Method (String, UInt32)
+ 
+
+Assigns a new string value to the pointer.
+
+**Namespace:**&nbsp;<a href="N_Vanara_InteropServices">Vanara.InteropServices</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public bool Assign(
+	string s,
+	out uint charsAllocated
+)
+```
+
+**VB**<br />
+``` VB
+Public Function Assign ( 
+	s As String,
+	<OutAttribute> ByRef charsAllocated As UInteger
+) As Boolean
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>s</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The string value.</dd><dt>charsAllocated</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ctys3981" target="_blank">System.UInt32</a><br />The character count allocated.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if new memory was allocated for the string; `false` if otherwise.
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_InteropServices_StrPtrUni">StrPtrUni Structure</a><br /><a href="Overload_Vanara_InteropServices_StrPtrUni_Assign">Assign Overload</a><br /><a href="N_Vanara_InteropServices">Vanara.InteropServices Namespace</a><br />

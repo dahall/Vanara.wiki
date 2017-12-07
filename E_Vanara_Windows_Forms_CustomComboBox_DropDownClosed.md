@@ -1,0 +1,29 @@
+# CustomComboBox.DropDownClosed Event
+ 
+
+Occurs when the drop-down portion of the <a href="T_Vanara_Windows_Forms_CustomComboBox">CustomComboBox</a> is no longer visible.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public event EventHandler DropDownClosed
+```
+
+**VB**<br />
+``` VB
+Public Event DropDownClosed As EventHandler
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CustomComboBox.cs" title="View the source code">View Source</a><br />
+
+#### Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/xhb70ccc" target="_blank">System.EventHandler</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_CustomComboBox">CustomComboBox Class</a><br /><a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms Namespace</a><br />

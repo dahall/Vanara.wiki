@@ -1,0 +1,29 @@
+# AttributedComponentDesigner(*TComponent*).PropertiesToRemove Property 
+ 
+
+\[Missing <summary> documentation for "P:Vanara.Windows.Forms.Design.AttributedComponentDesigner`1.PropertiesToRemove"\]
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Design">Vanara.Windows.Forms.Design</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected virtual IEnumerable<string> PropertiesToRemove { get; }
+```
+
+**VB**<br />
+``` VB
+Protected Overridable ReadOnly Property PropertiesToRemove As IEnumerable(Of String)
+	Get
+```
+
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>)
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_Design_AttributedComponentDesigner_1">AttributedComponentDesigner(TComponent) Class</a><br /><a href="N_Vanara_Windows_Forms_Design">Vanara.Windows.Forms.Design Namespace</a><br />

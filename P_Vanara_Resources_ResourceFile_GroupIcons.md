@@ -1,0 +1,30 @@
+# ResourceFile.GroupIcons Property 
+ 
+
+\[Missing <summary> documentation for "P:Vanara.Resources.ResourceFile.GroupIcons"\]
+
+**Namespace:**&nbsp;<a href="N_Vanara_Resources">Vanara.Resources</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public ResourceFile.GroupIconResIndexer GroupIcons { get; }
+```
+
+**VB**<br />
+``` VB
+Public ReadOnly Property GroupIcons As ResourceFile.GroupIconResIndexer
+	Get
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Resources/ResourceFile.cs" title="View the source code">View Source</a><br />
+
+#### Property Value
+Type: <a href="T_Vanara_Resources_ResourceFile_GroupIconResIndexer">ResourceFile.GroupIconResIndexer</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Resources_ResourceFile">ResourceFile Class</a><br /><a href="N_Vanara_Resources">Vanara.Resources Namespace</a><br />

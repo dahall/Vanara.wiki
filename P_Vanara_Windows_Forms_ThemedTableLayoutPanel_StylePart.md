@@ -1,0 +1,31 @@
+# ThemedTableLayoutPanel.StylePart Property 
+ 
+
+Gets or sets the style part.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public int StylePart { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property StylePart As Integer
+	Get
+	Set
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/ThemedTableLayoutPanel.cs" title="View the source code">View Source</a><br />
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />The style part.
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_ThemedTableLayoutPanel">ThemedTableLayoutPanel Class</a><br /><a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms Namespace</a><br />

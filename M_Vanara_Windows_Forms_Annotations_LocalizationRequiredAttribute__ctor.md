@@ -1,0 +1,25 @@
+# LocalizationRequiredAttribute Constructor 
+ 
+
+Initializes a new instance of the <a href="T_Vanara_Windows_Forms_Annotations_LocalizationRequiredAttribute">LocalizationRequiredAttribute</a> class
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Annotations">Vanara.Windows.Forms.Annotations</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public LocalizationRequiredAttribute()
+```
+
+**VB**<br />
+``` VB
+Public Sub New
+```
+
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_Annotations_LocalizationRequiredAttribute">LocalizationRequiredAttribute Class</a><br /><a href="Overload_Vanara_Windows_Forms_Annotations_LocalizationRequiredAttribute__ctor">LocalizationRequiredAttribute Overload</a><br /><a href="N_Vanara_Windows_Forms_Annotations">Vanara.Windows.Forms.Annotations Namespace</a><br />

@@ -1,0 +1,31 @@
+# ShellLink.IconPath Property 
+ 
+
+Gets the path to the file containing the icon for this shortcut.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public string IconPath { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property IconPath As String
+	Get
+	Set
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Shell/ShellLink.cs" title="View the source code">View Source</a><br />
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Shell_ShellLink">ShellLink Class</a><br /><a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell Namespace</a><br />

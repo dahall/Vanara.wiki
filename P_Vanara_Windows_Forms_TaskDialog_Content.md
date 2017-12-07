@@ -1,0 +1,31 @@
+# TaskDialog.Content Property 
+ 
+
+The string to be used for the dialog’s primary content. If the EnableHyperlinks member is true, then this string may contain hyper-links in the form: Hyper-link Text. WARNING: Enabling hyper-links when using content from an unsafe source may cause security vulnerabilities.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+public string Content { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property Content As String
+	Get
+	Set
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/TaskDialog.cs" title="View the source code">View Source</a><br />
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_TaskDialog">TaskDialog Class</a><br /><a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms Namespace</a><br />

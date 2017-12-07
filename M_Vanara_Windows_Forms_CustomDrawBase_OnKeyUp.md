@@ -1,0 +1,33 @@
+# CustomDrawBase.OnKeyUp Method 
+ 
+
+Raises the <a href="http://msdn2.microsoft.com/en-us/library/ey143f2h" target="_blank">KeyUp</a> event.
+
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+
+## Syntax
+
+**C#**<br />
+``` C#
+protected override void OnKeyUp(
+	KeyEventArgs e
+)
+```
+
+**VB**<br />
+``` VB
+Protected Overrides Sub OnKeyUp ( 
+	e As KeyEventArgs
+)
+```
+
+<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CustomDrawBase.cs" title="View the source code">View Source</a><br />
+
+#### Parameters
+&nbsp;<dl><dt>e</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1660kh1c" target="_blank">System.Windows.Forms.KeyEventArgs</a><br />A <a href="http://msdn2.microsoft.com/en-us/library/1660kh1c" target="_blank">KeyEventArgs</a> that contains the event data.</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_Windows_Forms_CustomDrawBase">CustomDrawBase Class</a><br /><a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms Namespace</a><br />
