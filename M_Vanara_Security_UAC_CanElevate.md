@@ -3,7 +3,7 @@
 
 Determines whether the provided process can be elevated. Effectively, this checks that UAC is available and that the process is running under an account that belongs to the Administrators group.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.4
 
 ## Syntax
 

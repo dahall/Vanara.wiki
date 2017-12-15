@@ -3,7 +3,7 @@
 
 Gets the length of the file on the disk. If the file is compressed, this will return the compressed size.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -22,7 +22,7 @@ Public Shared Function GetPhysicalLength (
 ) As ULong
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/System/FileInfoExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Extensions/FileInfoExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>fi</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/akth6b1k" target="_blank">System.IO.FileInfo</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/akth6b1k" target="_blank">FileInfo</a> instance.</dd></dl>

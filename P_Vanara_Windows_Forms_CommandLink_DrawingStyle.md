@@ -3,7 +3,7 @@
 
 Gets or sets the drawing style for custom drawing. By default, a style the resembles how Vista renders Command Links is provided.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -19,7 +19,7 @@ Public Property DrawingStyle As IDrawingStyle(Of CommandLink, PushButtonState)
 	Set
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CommandLink.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/CommandLink.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
 Type: <a href="T_Vanara_Windows_Forms_IDrawingStyle_2">IDrawingStyle</a>(<a href="T_Vanara_Windows_Forms_CommandLink">CommandLink</a>, <a href="http://msdn2.microsoft.com/en-us/library/9z318cy9" target="_blank">PushButtonState</a>)<br />The drawing style class.

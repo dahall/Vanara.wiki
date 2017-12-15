@@ -3,7 +3,7 @@
 
 Gets or sets the height in pixels of the drop-down portion of the <a href="http://msdn2.microsoft.com/en-us/library/t14e0ws8" target="_blank">ComboBox</a>.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -19,7 +19,7 @@ Public Property DropDownHeight As Integer
 	Set
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CustomComboBox.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/CustomComboBox.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />

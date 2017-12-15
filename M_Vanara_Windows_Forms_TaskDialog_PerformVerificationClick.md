@@ -3,7 +3,7 @@
 
 Check or uncheck the verification checkbox in the TaskDialog.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -23,7 +23,7 @@ Public Sub PerformVerificationClick (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/TaskDialog.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Dialogs/TaskDialog/TaskDialog.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>checkedState</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />The checked state to set the verification checkbox.</dd><dt>setKeyboardFocusToCheckBox</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />True to set the keyboard focus to the checkbox, and false otherwise.</dd></dl>

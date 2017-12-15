@@ -3,7 +3,7 @@
 
 Retrieves the size of a rectangular area into which a control can be fitted.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Public Overrides Function GetPreferredSize (
 ) As Size
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/ThemedLabel.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/ThemedLabel.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>proposedSize</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bfwt6fe5" target="_blank">System.Drawing.Size</a><br />The custom-sized area for a control.</dd></dl>

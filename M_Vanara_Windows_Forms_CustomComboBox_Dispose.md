@@ -3,7 +3,7 @@
 
 Releases the unmanaged resources used by the <a href="http://msdn2.microsoft.com/en-us/library/t14e0ws8" target="_blank">ComboBox</a> and optionally releases the managed resources.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Protected Overrides Sub Dispose (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CustomComboBox.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/CustomComboBox.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>disposing</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />true to release both managed and unmanaged resources; false to release only unmanaged resources.</dd></dl>

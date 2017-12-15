@@ -3,7 +3,7 @@
 
 Detach a virtual disk that was previously attached with the ATTACH_VIRTUAL_DISK_FLAG_PERMANENT_LIFETIME flag or calling <a href="M_Vanara_IO_VirtualDisk_Attach">Attach(Boolean, Boolean, Boolean, FileSecurity)</a> and setting autoDetach to `false`.
 
-**Namespace:**&nbsp;<a href="N_Vanara_IO">Vanara.IO</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_IO">Vanara.IO</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 

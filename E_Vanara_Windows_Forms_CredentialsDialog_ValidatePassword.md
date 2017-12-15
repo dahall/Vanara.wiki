@@ -3,7 +3,7 @@
 
 Occurs after the OK button has been clicked for validation of the supplied credentials.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -17,7 +17,7 @@ public event EventHandler<CredentialsDialog.PasswordValidatorEventArgs> Validate
 Public Event ValidatePassword As EventHandler(Of CredentialsDialog.PasswordValidatorEventArgs)
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CredentialsDialog.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Dialogs/CredentialsDialog/CredentialsDialog.cs" title="View the source code">View Source</a><br />
 
 #### Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/db0etb8x" target="_blank">System.EventHandler</a>(<a href="T_Vanara_Windows_Forms_CredentialsDialog_PasswordValidatorEventArgs">CredentialsDialog.PasswordValidatorEventArgs</a>)

@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.FileInfoExtension.GetNtfsCompression(System.IO.FileSystemInfo)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -22,7 +22,7 @@ Public Shared Function GetNtfsCompression (
 ) As Boolean
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/System/FileInfoExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Extensions/FileInfoExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>fi</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/975xhcs9" target="_blank">System.IO.FileSystemInfo</a><br />\[Missing <param name="fi"/> documentation for "M:Vanara.Extensions.FileInfoExtension.GetNtfsCompression(System.IO.FileSystemInfo)"\]</dd></dl>

@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.CursorExtension.GetSize(System.Windows.Forms.Cursor)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -22,7 +22,7 @@ Public Shared Function GetSize (
 ) As Size
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/CursorExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/CursorExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>cursor</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/sf27z138" target="_blank">System.Windows.Forms.Cursor</a><br />\[Missing <param name="cursor"/> documentation for "M:Vanara.Extensions.CursorExtension.GetSize(System.Windows.Forms.Cursor)"\]</dd></dl>

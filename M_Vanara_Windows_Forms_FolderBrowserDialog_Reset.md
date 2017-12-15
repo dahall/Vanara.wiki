@@ -3,7 +3,7 @@
 
 When overridden in a derived class, resets the properties of a common dialog box to their default values.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -17,7 +17,7 @@ public override void Reset()
 Public Overrides Sub Reset
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/FolderBrowserDialog.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Dialogs/FolderBrowserDialog.cs" title="View the source code">View Source</a><br />
 
 ## See Also
 

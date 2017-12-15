@@ -3,7 +3,7 @@
 
 Returns the string value held by a <a href="T_Vanara_InteropServices_SafeCoTaskMemString">SafeCoTaskMemString</a>.
 
-**Namespace:**&nbsp;<a href="N_Vanara_InteropServices">Vanara.InteropServices</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_InteropServices">Vanara.InteropServices</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.4
 
 ## Syntax
 

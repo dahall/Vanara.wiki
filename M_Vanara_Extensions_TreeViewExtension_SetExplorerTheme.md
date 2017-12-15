@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.TreeViewExtension.SetExplorerTheme(System.Windows.Forms.TreeView,System.Boolean)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -24,7 +24,7 @@ Public Shared Sub SetExplorerTheme (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/TreeViewExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/TreeViewExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>treeView</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/sc9ba94b" target="_blank">System.Windows.Forms.TreeView</a><br />\[Missing <param name="treeView"/> documentation for "M:Vanara.Extensions.TreeViewExtension.SetExplorerTheme(System.Windows.Forms.TreeView,System.Boolean)"\]</dd><dt>on (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="on"/> documentation for "M:Vanara.Extensions.TreeViewExtension.SetExplorerTheme(System.Windows.Forms.TreeView,System.Boolean)"\]</dd></dl>

@@ -6,7 +6,7 @@ Indicates that IEnumerable, passed as parameter, is not enumerated.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/e8kc3626" target="_blank">System.Attribute</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Vanara.Windows.Forms.Annotations.NoEnumerationAttribute<br />
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Annotations">Vanara.Windows.Forms.Annotations</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Annotations">Vanara.Windows.Forms.Annotations</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 

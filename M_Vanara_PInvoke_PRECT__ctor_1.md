@@ -1,0 +1,32 @@
+# PRECT Constructor (Rectangle)
+ 
+
+Initializes a new instance of the <a href="T_Vanara_PInvoke_PRECT">PRECT</a> class.
+
+**Namespace:**&nbsp;<a href="N_Vanara_PInvoke">Vanara.PInvoke</a><br />**Assembly:**&nbsp;Vanara.PInvoke.Shared (in Vanara.PInvoke.Shared.dll) Version: 1.0.4
+
+## Syntax
+
+**C#**<br />
+``` C#
+public PRECT(
+	Rectangle r
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub New ( 
+	r As Rectangle
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>r</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">System.Drawing.Rectangle</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">Rectangle</a> structure.</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_PInvoke_PRECT">PRECT Class</a><br /><a href="Overload_Vanara_PInvoke_PRECT__ctor">PRECT Overload</a><br /><a href="N_Vanara_PInvoke">Vanara.PInvoke Namespace</a><br />

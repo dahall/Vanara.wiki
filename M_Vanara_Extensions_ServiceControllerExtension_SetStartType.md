@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.ServiceControllerExtension.SetStartType(System.ServiceProcess.ServiceController,System.ServiceProcess.ServiceStartMode)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -24,7 +24,7 @@ Public Shared Sub SetStartType (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/System/ServiceControllerExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Extensions/ServiceControllerExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>svc</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/7fs05y7h" target="_blank">System.ServiceProcess.ServiceController</a><br />\[Missing <param name="svc"/> documentation for "M:Vanara.Extensions.ServiceControllerExtension.SetStartType(System.ServiceProcess.ServiceController,System.ServiceProcess.ServiceStartMode)"\]</dd><dt>mode</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e014k6x6" target="_blank">System.ServiceProcess.ServiceStartMode</a><br />\[Missing <param name="mode"/> documentation for "M:Vanara.Extensions.ServiceControllerExtension.SetStartType(System.ServiceProcess.ServiceController,System.ServiceProcess.ServiceStartMode)"\]</dd></dl>

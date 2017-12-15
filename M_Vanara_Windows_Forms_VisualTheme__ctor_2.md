@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_Vanara_Windows_Forms_VisualTheme">VisualTheme</a> class
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -25,7 +25,7 @@ Public Sub New (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/VisualTheme.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/VisualTheme.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>window</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/215475ec" target="_blank">System.Windows.Forms.IWin32Window</a><br />\[Missing <param name="window"/> documentation for "M:Vanara.Windows.Forms.VisualTheme.#ctor(System.Windows.Forms.IWin32Window,System.String,Vanara.PInvoke.UxTheme.OpenThemeDataOptions)"\]</dd><dt>classList</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="classList"/> documentation for "M:Vanara.Windows.Forms.VisualTheme.#ctor(System.Windows.Forms.IWin32Window,System.String,Vanara.PInvoke.UxTheme.OpenThemeDataOptions)"\]</dd><dt>opt (Optional)</dt><dd>Type: OpenThemeDataOptions<br />\[Missing <param name="opt"/> documentation for "M:Vanara.Windows.Forms.VisualTheme.#ctor(System.Windows.Forms.IWin32Window,System.String,Vanara.PInvoke.UxTheme.OpenThemeDataOptions)"\]</dd></dl>

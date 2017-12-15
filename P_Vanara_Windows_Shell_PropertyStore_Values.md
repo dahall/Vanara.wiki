@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "P:Vanara.Windows.Shell.PropertyStore.Values"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.Windows.Shell (in Vanara.Windows.Shell.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -18,7 +18,7 @@ Public ReadOnly Property Values As ICollection(Of Object)
 	Get
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/PropertyStore.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/Windows.Shell/PropertyStore.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/92t2ye13" target="_blank">ICollection</a>(<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>)

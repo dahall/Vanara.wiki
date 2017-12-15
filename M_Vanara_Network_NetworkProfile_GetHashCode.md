@@ -3,7 +3,7 @@
 
 Returns a hash code for this instance.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -17,7 +17,7 @@ public override int GetHashCode()
 Public Overrides Function GetHashCode As Integer
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Network/NetworkProfile.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Network/NetworkProfile.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />A hash code for this instance, suitable for use in hashing algorithms and data structures like a hash table.

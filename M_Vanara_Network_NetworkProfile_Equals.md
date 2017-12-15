@@ -3,7 +3,7 @@
 
 Determines whether the specified <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a> is equal to this instance.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Public Overrides Function Equals (
 ) As Boolean
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Network/NetworkProfile.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Network/NetworkProfile.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>obj</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a> to compare with this instance.</dd></dl>

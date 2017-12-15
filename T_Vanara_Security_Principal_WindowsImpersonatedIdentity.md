@@ -6,7 +6,7 @@ Impersonation of a user. Allows to execute code under another user context. Plea
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Vanara.Security.Principal.WindowsImpersonatedIdentity<br />
-**Namespace:**&nbsp;<a href="N_Vanara_Security_Principal">Vanara.Security.Principal</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security_Principal">Vanara.Security.Principal</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.4
 
 ## Syntax
 

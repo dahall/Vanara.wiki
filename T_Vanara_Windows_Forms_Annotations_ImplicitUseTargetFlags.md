@@ -3,7 +3,7 @@
 
 Specify what is considered used implicitly when marked with <a href="T_Vanara_Windows_Forms_Annotations_MeansImplicitUseAttribute">MeansImplicitUseAttribute</a> or <a href="T_Vanara_Windows_Forms_Annotations_UsedImplicitlyAttribute">UsedImplicitlyAttribute</a>.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Annotations">Vanara.Windows.Forms.Annotations</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Annotations">Vanara.Windows.Forms.Annotations</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 

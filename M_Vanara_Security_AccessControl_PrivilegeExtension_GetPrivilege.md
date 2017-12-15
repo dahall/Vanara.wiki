@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Security.AccessControl.PrivilegeExtension.GetPrivilege(Vanara.PInvoke.AdvApi32.LUID,System.String)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Security_AccessControl">Vanara.Security.AccessControl</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security_AccessControl">Vanara.Security.AccessControl</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.4
 
 ## Syntax
 

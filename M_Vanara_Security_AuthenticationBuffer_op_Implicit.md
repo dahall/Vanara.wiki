@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Security.AuthenticationBuffer.op_Implicit(Vanara.Security.AuthenticationBuffer)~System.IntPtr"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Public Shared Widening Operator CType (
 ) As IntPtr
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/AuthenticationBuffer.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Dialogs/CredentialsDialog/AuthenticationBuffer.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>b</dt><dd>Type: <a href="T_Vanara_Security_AuthenticationBuffer">Vanara.Security.AuthenticationBuffer</a><br />\[Missing <param name="b"/> documentation for "M:Vanara.Security.AuthenticationBuffer.op_Implicit(Vanara.Security.AuthenticationBuffer)~System.IntPtr"\]</dd></dl>

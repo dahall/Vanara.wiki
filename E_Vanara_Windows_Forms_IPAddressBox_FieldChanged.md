@@ -3,7 +3,7 @@
 
 Occurs when one of the fields change. To change the value set in the control, set the <a href="P_Vanara_Windows_Forms_IPAddressFieldChangedEventArgs_Value">Value</a> property.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -17,7 +17,7 @@ public event EventHandler<IPAddressFieldChangedEventArgs> FieldChanged
 Public Event FieldChanged As EventHandler(Of IPAddressFieldChangedEventArgs)
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/IPAddressBox.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/IPAddressBox.cs" title="View the source code">View Source</a><br />
 
 #### Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/db0etb8x" target="_blank">System.EventHandler</a>(<a href="T_Vanara_Windows_Forms_IPAddressFieldChangedEventArgs">IPAddressFieldChangedEventArgs</a>)

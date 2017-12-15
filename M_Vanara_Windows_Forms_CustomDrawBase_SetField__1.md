@@ -3,7 +3,7 @@
 
 Sets a field value to the new value. If the value has changed, the <a href="E_Vanara_Windows_Forms_CustomDrawBase_PropertyChanged">PropertyChanged</a> event is raised and the control will optionally be invalidated.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -31,7 +31,7 @@ Protected Overridable Function SetField(Of T As {Structure, New}) (
 ) As Boolean
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CustomDrawBase.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/CustomDrawBase.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>field</dt><dd>Type: *T*<br />A reference to the field.</dd><dt>value</dt><dd>Type: *T*<br />The new value.</dd><dt>propertyName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The name of the property.</dd><dt>invalidateOnSet (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />if set to `true` the control is invalidated if this is a changed value.</dd><dt>validate (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/018hxwa8" target="_blank">System.Action</a>(*T*)<br />An optional action function that is called when it is determined that this is a changed value.</dd></dl>

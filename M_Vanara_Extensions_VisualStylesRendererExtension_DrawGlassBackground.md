@@ -3,7 +3,7 @@
 
 Draws the background image of the current visual style element onto a glass background within the specified bounding rectangle and optionally clipped to the specified clipping rectangle.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -30,7 +30,7 @@ Public Shared Sub DrawGlassBackground (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/VisualStylesRendererExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/VisualStylesRendererExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>rnd</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s6tzc66d" target="_blank">System.Windows.Forms.VisualStyles.VisualStyleRenderer</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/s6tzc66d" target="_blank">VisualStyleRenderer</a> instance.</dd><dt>dc</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/43zaxb10" target="_blank">System.Drawing.IDeviceContext</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/43zaxb10" target="_blank">IDeviceContext</a> used to draw the background image.</dd><dt>bounds</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">System.Drawing.Rectangle</a><br />A <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">Rectangle</a> in which the background image is drawn.</dd><dt>clipRectangle (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(<a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">Rectangle</a>)<br />A <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">Rectangle</a> that defines a clipping rectangle for the drawing operation.</dd><dt>rightToLeft (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />If set to `true` flip the image for right to left layout.</dd></dl>

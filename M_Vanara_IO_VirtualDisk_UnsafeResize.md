@@ -3,7 +3,7 @@
 
 Resizes a virtual disk without checking the virtual disk's partition table to ensure that this truncation is safe.
 &nbsp;<table><tr><th>![Caution](media/AlertCaution.png) Caution</th></tr><tr><td>This method can cause unrecoverable data loss; use with care.</td></tr></table>&nbsp;
-**Namespace:**&nbsp;<a href="N_Vanara_IO">Vanara.IO</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_IO">Vanara.IO</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 

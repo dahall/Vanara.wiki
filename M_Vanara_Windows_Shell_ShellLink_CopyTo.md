@@ -3,7 +3,7 @@
 
 Copies an existing file to a new file, allowing the overwriting of an existing file.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.Windows.Shell (in Vanara.Windows.Shell.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -23,7 +23,7 @@ Public Function CopyTo (
 ) As ShellLink
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Shell/ShellLink.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/Windows.Shell/ShellLink.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>destShellLink</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The name of the new file to copy to.</dd><dt>overwrite (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />`true` to allow an existing file to be overwritten; otherwise `false`.</dd></dl>

@@ -6,7 +6,7 @@ Information and icons for any shell file.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/w4302s1f" target="_blank">System.MarshalByRefObject</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/975xhcs9" target="_blank">System.IO.FileSystemInfo</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vanara.Windows.Shell.ShellFileInfo<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Vanara_Windows_Shell_ShellLink">Vanara.Windows.Shell.ShellLink</a><br />
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.Windows.Shell (in Vanara.Windows.Shell.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Public Class ShellFileInfo
 	Inherits FileSystemInfo
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Shell/ShellFileInfo.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/Windows.Shell/ShellFileInfo.cs" title="View the source code">View Source</a><br />
 The ShellFileInfo type exposes the following members.
 
 

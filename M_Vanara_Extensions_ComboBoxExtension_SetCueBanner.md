@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.ComboBoxExtension.SetCueBanner(System.Windows.Forms.ComboBox,System.String)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -24,7 +24,7 @@ Public Shared Sub SetCueBanner (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/ComboBoxExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/ComboBoxExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>cb</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/t14e0ws8" target="_blank">System.Windows.Forms.ComboBox</a><br />\[Missing <param name="cb"/> documentation for "M:Vanara.Extensions.ComboBoxExtension.SetCueBanner(System.Windows.Forms.ComboBox,System.String)"\]</dd><dt>cueBannerText</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="cueBannerText"/> documentation for "M:Vanara.Extensions.ComboBoxExtension.SetCueBanner(System.Windows.Forms.ComboBox,System.String)"\]</dd></dl>

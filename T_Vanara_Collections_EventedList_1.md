@@ -1,12 +1,12 @@
 # EventedList(*T*) Class
  
 
-A generic list that provides event for changes to the list.
+A generic list that provides event for changes to the list. This is an alternative to ObservableCollection that provides distinct events for each action (add, insert, remove, changed).
 
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Vanara.Collections.EventedList(T)<br />
-**Namespace:**&nbsp;<a href="N_Vanara_Collections">Vanara.Collections</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Collections">Vanara.Collections</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -30,15 +30,15 @@ Public Class EventedList(Of T As INotifyPropertyChanged)
 <a href="https://github.com/dahall/Vanara/blob/master/src/Core/Collections/EventedList.cs" title="View the source code">View Source</a><br />
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>Type for the list.</dd></dl>&nbsp;
+&nbsp;<dl><dt>T</dt><dd>The type of elements in the collection.</dd></dl>&nbsp;
 The EventedList(T) type exposes the following members.
 
 
 ## Constructors
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Vanara_Collections_EventedList_1__ctor">EventedList(T)()</a></td><td>
 Initializes a new instance of the EventedList(T) class.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Vanara_Collections_EventedList_1__ctor_1">EventedList(T)(IEnumerable(T))</a></td><td>
-Initializes a new instance of the EventedList(T) class.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Vanara_Collections_EventedList_1__ctor_2">EventedList(T)(Int32)</a></td><td>
-Initializes a new instance of the EventedList(T) class.</td></tr></table>&nbsp;
+Initializes a new instance of the EventedList(T) class that contains elements copied from the specified collection.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Vanara_Collections_EventedList_1__ctor_2">EventedList(T)(Int32)</a></td><td>
+Initializes a new instance of the EventedList(T) class providing an initial capacity.</td></tr></table>&nbsp;
 <a href="#eventedlist(*t*)-class">Back to Top</a>
 
 ## Properties

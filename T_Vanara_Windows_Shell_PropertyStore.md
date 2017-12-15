@@ -6,7 +6,7 @@
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Vanara.Windows.Shell.PropertyStore<br />
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.Windows.Shell (in Vanara.Windows.Shell.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -25,7 +25,7 @@ Public Class PropertyStore
 	IEnumerable
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/PropertyStore.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/Windows.Shell/PropertyStore.cs" title="View the source code">View Source</a><br />
 The PropertyStore type exposes the following members.
 
 

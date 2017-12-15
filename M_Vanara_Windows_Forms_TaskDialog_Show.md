@@ -3,7 +3,7 @@
 
 Displays a task dialog with the specified main instruction, content, caption, buttons, and icon.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -29,7 +29,7 @@ Public Shared Function Show (
 ) As Integer
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/TaskDialog.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Dialogs/TaskDialog/TaskDialog.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>mainInstruction</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The text to display as the main instruction.</dd><dt>content (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The text to show as content below the main instruction. Value can be `null`.</dd><dt>caption (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The text to display in the title bar.</dd><dt>buttons (Optional)</dt><dd>Type: <a href="T_Vanara_Windows_Forms_TaskDialogCommonButtons">Vanara.Windows.Forms.TaskDialogCommonButtons</a><br />One or more of the <a href="T_Vanara_Windows_Forms_TaskDialogCommonButtons">TaskDialogCommonButtons</a> values that specifies which buttons to display in the task dialog.</dd><dt>icon (Optional)</dt><dd>Type: <a href="T_Vanara_Windows_Forms_TaskDialogIcon">Vanara.Windows.Forms.TaskDialogIcon</a><br />One of the <a href="T_Vanara_Windows_Forms_TaskDialogIcon">TaskDialogIcon</a> values that specifies which icon to display in the task dialog.</dd></dl>

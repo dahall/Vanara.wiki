@@ -3,7 +3,7 @@
 
 Locks the workstation's display, protecting it from unauthorized use.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Diagnostics">Vanara.Diagnostics</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Diagnostics">Vanara.Diagnostics</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -17,7 +17,7 @@ public static bool LockWorkStation()
 Public Shared Function LockWorkStation As Boolean
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Diagnostics/SystemShutdown.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Diagnostics/SystemShutdown.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />\[Missing <returns> documentation for "M:Vanara.Diagnostics.SystemShutdown.LockWorkStation"\]

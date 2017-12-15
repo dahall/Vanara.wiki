@@ -3,7 +3,7 @@
 
 Gets the SID_NAME_USE associated with the supplied <a href="P_Vanara_Security_AccessControl_SystemSecurity_SystemAccountInfo_Name">Name</a>.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Security_AccessControl">Vanara.Security.AccessControl</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security_AccessControl">Vanara.Security.AccessControl</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.4
 
 ## Syntax
 

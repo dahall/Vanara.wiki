@@ -3,7 +3,7 @@
 
 Starts the impersonation with the given <a href="http://msdn2.microsoft.com/en-us/library/e599ywa6" target="_blank">WindowsIdentity</a>. Please note that the account that instantiates this class needs to have the 'Act as part of operating system' privilege set.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Security_Principal">Vanara.Security.Principal</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security_Principal">Vanara.Security.Principal</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.4
 
 ## Syntax
 

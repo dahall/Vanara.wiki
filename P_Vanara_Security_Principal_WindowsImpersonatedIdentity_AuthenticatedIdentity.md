@@ -3,7 +3,7 @@
 
 Gets the authenticated identity.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Security_Principal">Vanara.Security.Principal</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security_Principal">Vanara.Security.Principal</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.4
 
 ## Syntax
 

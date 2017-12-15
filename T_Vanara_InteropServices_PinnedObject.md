@@ -6,7 +6,7 @@ A safe class that represents an object that is pinned in memory.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Vanara.InteropServices.PinnedObject<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Vanara_Security_AccessControl_PinnedAcl">Vanara.Security.AccessControl.PinnedAcl</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Vanara_Security_AccessControl_PinnedSid">Vanara.Security.AccessControl.PinnedSid</a><br />
-**Namespace:**&nbsp;<a href="N_Vanara_InteropServices">Vanara.InteropServices</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_InteropServices">Vanara.InteropServices</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.4
 
 ## Syntax
 

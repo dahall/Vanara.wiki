@@ -3,7 +3,7 @@
 
 Gets the icon associated with this ITEMIDLIST, if one does.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -24,7 +24,7 @@ Public Shared Function GetIcon (
 ) As Icon
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/IconExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/IconExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>pidl</dt><dd>Type: PIDL<br />The ITEMIDLIST pointer from which to retrieve the icon.</dd><dt>small</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />if set to `true` retrieves the small (usually 16x16) icon; other retrieves the large icon (usually 32x32).</dd></dl>

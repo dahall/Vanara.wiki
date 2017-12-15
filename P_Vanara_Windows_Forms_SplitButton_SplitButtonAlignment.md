@@ -3,7 +3,7 @@
 
 Gets or sets the alignment of the split button image.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -19,7 +19,7 @@ Public Property SplitButtonAlignment As LeftRightAlignment
 	Set
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/SplitButton.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/SplitButton.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/sbs2d757" target="_blank">LeftRightAlignment</a><br />The split button alignment.

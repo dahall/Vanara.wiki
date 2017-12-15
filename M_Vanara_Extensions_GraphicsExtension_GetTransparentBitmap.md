@@ -3,7 +3,7 @@
 
 Gets a transparent bitmap given two non-transparent bitmaps drawn against a white and black background respectively.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -23,7 +23,7 @@ Public Shared Function GetTransparentBitmap (
 ) As Bitmap
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/GraphicsExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/GraphicsExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>whiteBmp</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/4e7y164x" target="_blank">System.Drawing.Bitmap</a><br />A non-transparent bitmap drawn against a white background.</dd><dt>blackBmp</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/4e7y164x" target="_blank">System.Drawing.Bitmap</a><br />A non-transparent bitmap drawn against a black background.</dd></dl>

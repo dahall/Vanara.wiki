@@ -1,9 +1,9 @@
 # EventedList(*T*) Constructor (Int32)
  
 
-Initializes a new instance of the <a href="T_Vanara_Collections_EventedList_1">EventedList(T)</a> class.
+Initializes a new instance of the <a href="T_Vanara_Collections_EventedList_1">EventedList(T)</a> class providing an initial capacity.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Collections">Vanara.Collections</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Collections">Vanara.Collections</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.4
 
 ## Syntax
 

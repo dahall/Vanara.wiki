@@ -3,7 +3,7 @@
 
 Gets the destination rectangle given a source rectangle, alignment and output size.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -25,7 +25,7 @@ Public Shared Function GetRectangleFromAlignment (
 ) As Rectangle
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/GraphicsExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/GraphicsExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>alignment</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/7ded0ec2" target="_blank">System.Drawing.ContentAlignment</a><br />The alignment of the new rectangle.</dd><dt>bounds</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">System.Drawing.Rectangle</a><br />The initial bounding rectangle.</dd><dt>size</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/bfwt6fe5" target="_blank">System.Drawing.Size</a><br />The size of the output rectangle.</dd></dl>

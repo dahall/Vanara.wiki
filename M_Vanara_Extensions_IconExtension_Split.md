@@ -3,7 +3,7 @@
 
 Split an Icon consists of multiple icons into an array of Icon each consists of single icons.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -22,7 +22,7 @@ Public Shared Function Split (
 ) As Icon()
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/IconExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/IconExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>icon</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/wkat843k" target="_blank">System.Drawing.Icon</a><br />A System.Drawing.Icon to be split.</dd></dl>

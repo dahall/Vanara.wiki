@@ -3,7 +3,7 @@
 
 Adds the specified image to the ImageList as an overlay, using the specified color to determine transparency.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -26,7 +26,7 @@ Public Shared Function AddOverlay (
 ) As Integer
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/ImageListExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/ImageListExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>imageList</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/syz61hka" target="_blank">System.Windows.Forms.ImageList</a><br />The image list.</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/k7e7b2kd" target="_blank">System.Drawing.Image</a><br />A Bitmap of the image to add to the list.</dd><dt>transparentColor</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />The color to use as the transparent color within the Bitmap.</dd></dl>

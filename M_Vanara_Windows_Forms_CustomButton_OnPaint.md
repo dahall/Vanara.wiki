@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Windows.Forms.CustomButton.OnPaint(System.Windows.Forms.PaintEventArgs)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Protected Overrides Sub OnPaint (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CustomButton.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/CustomButton.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>e</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1yfbfys7" target="_blank">System.Windows.Forms.PaintEventArgs</a><br />\[Missing <param name="e"/> documentation for "M:Vanara.Windows.Forms.CustomButton.OnPaint(System.Windows.Forms.PaintEventArgs)"\]</dd></dl>

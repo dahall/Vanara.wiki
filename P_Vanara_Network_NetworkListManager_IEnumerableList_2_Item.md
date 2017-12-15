@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "P:Vanara.Network.NetworkListManager.IEnumerableList`2.Item(`1)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -22,7 +22,7 @@ ReadOnly Default Property Item (
 	Get
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Network/NetworkListManager.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Network/NetworkListManager.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>id</dt><dd>Type: <a href="T_Vanara_Network_NetworkListManager_IEnumerableList_2">*TLookup*</a><br /></dd></dl>

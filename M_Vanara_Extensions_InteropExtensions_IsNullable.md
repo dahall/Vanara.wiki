@@ -3,7 +3,7 @@
 
 Determines whether this type is nullable (derived from <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">Nullable(T)</a>).
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.4
 
 ## Syntax
 

@@ -3,7 +3,7 @@
 
 Gets or sets the image list index value of the image displayed on the button control.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Public Property ImageIndex As Integer
 	Set
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CustomDrawBase.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/CustomDrawBase.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />A zero-based index, which represents the image position in an <a href="P_Vanara_Windows_Forms_CustomDrawBase_ImageList">ImageList</a>. The default is -1.

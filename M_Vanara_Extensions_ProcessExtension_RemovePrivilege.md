@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.ProcessExtension.RemovePrivilege(System.Diagnostics.Process,Vanara.Security.AccessControl.SystemPrivilege)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -24,7 +24,7 @@ Public Shared Sub RemovePrivilege (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/System/ProcessExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Extensions/ProcessExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>process</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ccf1tfx0" target="_blank">System.Diagnostics.Process</a><br />\[Missing <param name="process"/> documentation for "M:Vanara.Extensions.ProcessExtension.RemovePrivilege(System.Diagnostics.Process,Vanara.Security.AccessControl.SystemPrivilege)"\]</dd><dt>privilege</dt><dd>Type: <a href="T_Vanara_Security_AccessControl_SystemPrivilege">Vanara.Security.AccessControl.SystemPrivilege</a><br />\[Missing <param name="privilege"/> documentation for "M:Vanara.Extensions.ProcessExtension.RemovePrivilege(System.Diagnostics.Process,Vanara.Security.AccessControl.SystemPrivilege)"\]</dd></dl>

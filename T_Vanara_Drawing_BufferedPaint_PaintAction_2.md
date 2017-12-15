@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "T:Vanara.Drawing.BufferedPaint.PaintAction`2"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Drawing">Vanara.Drawing</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Drawing">Vanara.Drawing</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -28,7 +28,7 @@ Public Delegate Sub PaintAction(Of In TState, In TParam) (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Drawing/BufferedPaint.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Drawing/BufferedPaint.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>graphics</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ac148eb3" target="_blank">System.Drawing.Graphics</a><br /></dd><dt>bounds</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">System.Drawing.Rectangle</a><br /></dd><dt>currentState</dt><dd>Type: *TState*<br /></dd><dt>data</dt><dd>Type: *TParam*<br /></dd></dl>

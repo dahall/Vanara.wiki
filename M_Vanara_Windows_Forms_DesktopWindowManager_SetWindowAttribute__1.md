@@ -3,7 +3,7 @@
 
 Sets the specified window attribute through the Desktop Window Manager (DWM).
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -28,7 +28,7 @@ Public Shared Sub SetWindowAttribute(Of T As {Structure, New}) (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/DesktopWindowManager.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/DesktopWindowManager.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>window</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/215475ec" target="_blank">System.Windows.Forms.IWin32Window</a><br />The window.</dd><dt>attribute</dt><dd>Type: <a href="T_Vanara_Windows_Forms_DesktopWindowManager_SetWindowAttr">Vanara.Windows.Forms.DesktopWindowManager.SetWindowAttr</a><br />The attribute.</dd><dt>value</dt><dd>Type: *T*<br />The value.</dd></dl>

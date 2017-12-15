@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "T:Vanara.Drawing.BufferedPaint.GetDuration`1"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Drawing">Vanara.Drawing</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Drawing">Vanara.Drawing</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -24,7 +24,7 @@ Public Delegate Function GetDuration(Of In TState) (
 ) As Integer
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Drawing/BufferedPaint.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Drawing/BufferedPaint.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>oldState</dt><dd>Type: *TState*<br /></dd><dt>newState</dt><dd>Type: *TState*<br /></dd></dl>

@@ -3,7 +3,7 @@
 
 Enable the Aero "Blur Behind" effect on a specific region of a drawing area. Background must be black.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -30,7 +30,7 @@ Public Shared Sub EnableBlurBehind (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/DesktopWindowManager.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/DesktopWindowManager.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>window</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/215475ec" target="_blank">System.Windows.Forms.IWin32Window</a><br />The window.</dd><dt>graphics</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ac148eb3" target="_blank">System.Drawing.Graphics</a><br />The graphics area on which the region resides.</dd><dt>region</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/3x5499zt" target="_blank">System.Drawing.Region</a><br />The region within the client area to apply the blur behind.</dd><dt>enabled</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />`true` to enable blur behind for this region, `false` to disable it.</dd><dt>transitionOnMaximized</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />`true` if the window's colorization should transition to match the maximized windows; otherwise, `false`.</dd></dl>

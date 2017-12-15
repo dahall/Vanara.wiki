@@ -3,7 +3,7 @@
 
 Raises the <a href="http://msdn2.microsoft.com/en-us/library/07t9694z" target="_blank">KeyPress</a> event.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Protected Overrides Sub OnKeyPress (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/DisabledItemComboBox.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/DisabledItemComboBox.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>e</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/66b3cw7x" target="_blank">System.Windows.Forms.KeyPressEventArgs</a><br />A <a href="http://msdn2.microsoft.com/en-us/library/66b3cw7x" target="_blank">KeyPressEventArgs</a> that contains the event data.</dd></dl>

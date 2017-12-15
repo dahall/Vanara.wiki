@@ -3,7 +3,7 @@
 
 Sets the valid range for the specified field in the IP address control.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -25,7 +25,7 @@ Public Function SetFieldRange (
 ) As Boolean
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/IPAddressBox.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/IPAddressBox.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>field</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />A zero-based field index to which the range will be applied.</dd><dt>minValue</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a><br />The lower limit of the range (inclusive).</dd><dt>maxValue</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a><br />The upper limit of the range (inclusive).</dd></dl>

@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Security.AccountUtils.IsServiceAccount(System.Security.Principal.WindowsIdentity)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.Security (in Vanara.Security.dll) Version: 1.0.4
 
 ## Syntax
 

@@ -6,7 +6,7 @@ Safe container for an authentication buffer. Allows for creation using native `C
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Vanara.Security.AuthenticationBuffer<br />
-**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Public Class AuthenticationBuffer
 	Implements IDisposable
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/AuthenticationBuffer.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Dialogs/CredentialsDialog/AuthenticationBuffer.cs" title="View the source code">View Source</a><br />
 The AuthenticationBuffer type exposes the following members.
 
 

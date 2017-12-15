@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Windows.Forms.CustomDrawBase.SetState(Vanara.Windows.Forms.ControlState,System.Boolean,System.Boolean)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -25,7 +25,7 @@ Protected Overridable Function SetState (
 ) As Boolean
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CustomDrawBase.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/CustomDrawBase.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>stateVal</dt><dd>Type: <a href="T_Vanara_Windows_Forms_ControlState">Vanara.Windows.Forms.ControlState</a><br />\[Missing <param name="stateVal"/> documentation for "M:Vanara.Windows.Forms.CustomDrawBase.SetState(Vanara.Windows.Forms.ControlState,System.Boolean,System.Boolean)"\]</dd><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="value"/> documentation for "M:Vanara.Windows.Forms.CustomDrawBase.SetState(Vanara.Windows.Forms.ControlState,System.Boolean,System.Boolean)"\]</dd><dt>invalidateOnSet (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="invalidateOnSet"/> documentation for "M:Vanara.Windows.Forms.CustomDrawBase.SetState(Vanara.Windows.Forms.ControlState,System.Boolean,System.Boolean)"\]</dd></dl>

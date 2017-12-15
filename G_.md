@@ -22,6 +22,8 @@ Interop helper classes
 Disk and virtual machines
 </td></tr><tr><td><a href="N_Vanara_Network">Vanara.Network</a></td><td>
 Networking
+</td></tr><tr><td><a href="N_Vanara_PInvoke">Vanara.PInvoke</a></td><td>
+Structures and classes to support PInvoke actions.
 </td></tr><tr><td><a href="N_Vanara_Resources">Vanara.Resources</a></td><td>
 Working with resource files
 </td></tr><tr><td><a href="G_Vanara_Security">Vanara.Security</a></td><td>

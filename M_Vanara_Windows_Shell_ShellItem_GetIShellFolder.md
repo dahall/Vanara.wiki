@@ -3,7 +3,7 @@
 
 Gets the IShellFolder interface associated with this item.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.Windows.Shell (in Vanara.Windows.Shell.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -17,7 +17,7 @@ public IShellFolder GetIShellFolder()
 Public Function GetIShellFolder As IShellFolder
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Shell/ShellItem.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/Windows.Shell/ShellItem.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
 Type: IShellFolder<br />An IShellFolder interface associated with this item.

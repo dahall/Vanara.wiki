@@ -3,7 +3,7 @@
 
 Gets all local profiles.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -17,7 +17,7 @@ public static IEnumerable<NetworkProfile> GetAllLocalProfiles()
 Public Shared Function GetAllLocalProfiles As IEnumerable(Of NetworkProfile)
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Network/NetworkProfile.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Network/NetworkProfile.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable</a>(<a href="T_Vanara_Network_NetworkProfile">NetworkProfile</a>)<br />Array of <a href="T_Vanara_Network_NetworkProfile">NetworkProfile</a> objects.

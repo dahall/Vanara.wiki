@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.FileInfoExtension.SetNtfsCompressionAsync(System.IO.FileSystemInfo,System.Boolean)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -24,7 +24,7 @@ Public Shared Function SetNtfsCompressionAsync (
 ) As Task
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/System/FileInfoExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Extensions/FileInfoExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>fi</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/975xhcs9" target="_blank">System.IO.FileSystemInfo</a><br />\[Missing <param name="fi"/> documentation for "M:Vanara.Extensions.FileInfoExtension.SetNtfsCompressionAsync(System.IO.FileSystemInfo,System.Boolean)"\]</dd><dt>compressed</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="compressed"/> documentation for "M:Vanara.Extensions.FileInfoExtension.SetNtfsCompressionAsync(System.IO.FileSystemInfo,System.Boolean)"\]</dd></dl>

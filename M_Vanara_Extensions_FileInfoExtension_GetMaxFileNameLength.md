@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.FileInfoExtension.GetMaxFileNameLength(System.IO.DriveInfo)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -22,7 +22,7 @@ Public Shared Function GetMaxFileNameLength (
 ) As UInteger
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/System/FileInfoExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Extensions/FileInfoExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>di</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/abt1306t" target="_blank">System.IO.DriveInfo</a><br />\[Missing <param name="di"/> documentation for "M:Vanara.Extensions.FileInfoExtension.GetMaxFileNameLength(System.IO.DriveInfo)"\]</dd></dl>

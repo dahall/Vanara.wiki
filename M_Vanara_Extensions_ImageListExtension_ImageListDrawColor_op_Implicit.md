@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.ImageListExtension.ImageListDrawColor.op_Implicit(System.Drawing.Color)~Vanara.Extensions.ImageListExtension.ImageListDrawColor"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Public Shared Widening Operator CType (
 ) As ImageListExtension.ImageListDrawColor
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/ImageListExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/ImageListExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>c</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />\[Missing <param name="c"/> documentation for "M:Vanara.Extensions.ImageListExtension.ImageListDrawColor.op_Implicit(System.Drawing.Color)~Vanara.Extensions.ImageListExtension.ImageListDrawColor"\]</dd></dl>

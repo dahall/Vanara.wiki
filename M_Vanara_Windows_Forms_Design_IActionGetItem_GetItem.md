@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Windows.Forms.Design.IActionGetItem.GetItem(System.ComponentModel.Design.DesignerActionList,System.Reflection.MemberInfo)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Design">Vanara.Windows.Forms.Design</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms_Design">Vanara.Windows.Forms.Design</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 

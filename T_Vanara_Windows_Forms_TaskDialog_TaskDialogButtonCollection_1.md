@@ -6,7 +6,7 @@ A collection of <a href="T_Vanara_Windows_Forms_TaskDialogButton">TaskDialogButt
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/6sh2ey19" target="_blank">System.Collections.Generic.List</a>(*T*)<br />&nbsp;&nbsp;&nbsp;&nbsp;Vanara.Windows.Forms.TaskDialog.TaskDialogButtonCollection(T)<br />
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -25,7 +25,7 @@ Public Class TaskDialogButtonCollection(Of T As TaskDialog.TaskDialogButtonBase)
 	Implements IDisposable
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/TaskDialog.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Dialogs/TaskDialog/TaskDialog.cs" title="View the source code">View Source</a><br />
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "T:Vanara.Windows.Forms.TaskDialog.TaskDialogButtonCollection`1"\]</dd></dl>&nbsp;

@@ -3,7 +3,7 @@
 
 Releases the unmanaged resources used by the <a href="T_Vanara_Drawing_BufferedPaintHandle">BufferedPaintHandle</a> and optionally releases the managed resources
 
-**Namespace:**&nbsp;<a href="N_Vanara_Drawing">Vanara.Drawing</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Drawing">Vanara.Drawing</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 

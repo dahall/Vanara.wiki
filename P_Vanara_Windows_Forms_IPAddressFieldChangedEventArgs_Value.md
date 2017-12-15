@@ -3,7 +3,7 @@
 
 The new value of the field specified in the <a href="P_Vanara_Windows_Forms_IPAddressFieldChangedEventArgs_Field">Field</a> property. This property can be set to any value that is within the range of the field and the control will place this new value in the field.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 

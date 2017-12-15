@@ -3,7 +3,7 @@
 
 Gets or sets a value indicating whether this <a href="T_Vanara_Windows_Forms_CredentialsDialog_PasswordValidatorEventArgs">CredentialsDialog.PasswordValidatorEventArgs</a> is validated.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -19,7 +19,7 @@ Public Property Validated As Boolean
 	Set
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CredentialsDialog.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Dialogs/CredentialsDialog/CredentialsDialog.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />`true` if validated; otherwise, `false`.

@@ -6,7 +6,7 @@
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Vanara.Resources.ResourceFile.ImageResIndexer(T)<br />
-**Namespace:**&nbsp;<a href="N_Vanara_Resources">Vanara.Resources</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Resources">Vanara.Resources</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ public class ImageResIndexer<T>
 Public Class ImageResIndexer(Of T)
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Resources/ResourceFile.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Resources/ResourceFile.cs" title="View the source code">View Source</a><br />
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "T:Vanara.Resources.ResourceFile.ImageResIndexer`1"\]</dd></dl>&nbsp;

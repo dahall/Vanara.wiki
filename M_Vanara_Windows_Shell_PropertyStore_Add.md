@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Windows.Shell.PropertyStore.Add(System.Collections.Generic.KeyValuePair{Vanara.PInvoke.Ole32.PROPERTYKEY,System.Object})"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.Windows.Shell (in Vanara.Windows.Shell.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Public Sub Add (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/PropertyStore.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/Windows.Shell/PropertyStore.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>item</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5tbh8a42" target="_blank">System.Collections.Generic.KeyValuePair</a>(PROPERTYKEY, <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>)<br />\[Missing <param name="item"/> documentation for "M:Vanara.Windows.Shell.PropertyStore.Add(System.Collections.Generic.KeyValuePair{Vanara.PInvoke.Ole32.PROPERTYKEY,System.Object})"\]</dd></dl>

@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_Vanara_Windows_Forms_CustomButton_DrawPattern">CustomButton.DrawPattern</a> class
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Forms">Vanara.Windows.Forms</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -27,7 +27,7 @@ Public Sub New (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/CustomButton.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Controls/CustomButton.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>fill</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />\[Missing <param name="fill"/> documentation for "M:Vanara.Windows.Forms.CustomButton.DrawPattern.#ctor(System.Drawing.Color,System.Drawing.Color,System.Drawing.Color,System.Int32)"\]</dd><dt>line</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />\[Missing <param name="line"/> documentation for "M:Vanara.Windows.Forms.CustomButton.DrawPattern.#ctor(System.Drawing.Color,System.Drawing.Color,System.Drawing.Color,System.Int32)"\]</dd><dt>text</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />\[Missing <param name="text"/> documentation for "M:Vanara.Windows.Forms.CustomButton.DrawPattern.#ctor(System.Drawing.Color,System.Drawing.Color,System.Drawing.Color,System.Int32)"\]</dd><dt>imageIndex (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="imageIndex"/> documentation for "M:Vanara.Windows.Forms.CustomButton.DrawPattern.#ctor(System.Drawing.Color,System.Drawing.Color,System.Drawing.Color,System.Int32)"\]</dd></dl>

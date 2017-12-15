@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.ButtonExtension.SetElevationRequiredState(System.Windows.Forms.ButtonBase,System.Boolean)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -24,7 +24,7 @@ Public Shared Sub SetElevationRequiredState (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/ButtonExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/ButtonExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>btn</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/9zc7h34s" target="_blank">System.Windows.Forms.ButtonBase</a><br />\[Missing <param name="btn"/> documentation for "M:Vanara.Extensions.ButtonExtension.SetElevationRequiredState(System.Windows.Forms.ButtonBase,System.Boolean)"\]</dd><dt>required (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="required"/> documentation for "M:Vanara.Extensions.ButtonExtension.SetElevationRequiredState(System.Windows.Forms.ButtonBase,System.Boolean)"\]</dd></dl>

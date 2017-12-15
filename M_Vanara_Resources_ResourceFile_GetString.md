@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Resources.ResourceFile.GetString(System.Int32)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Resources">Vanara.Resources</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Resources">Vanara.Resources</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Protected Overridable Function GetString (
 ) As String
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Resources/ResourceFile.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Resources/ResourceFile.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>id</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="id"/> documentation for "M:Vanara.Resources.ResourceFile.GetString(System.Int32)"\]</dd></dl>

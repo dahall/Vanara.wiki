@@ -3,7 +3,7 @@
 
 Implicitly converts an instance of <a href="T_Vanara_Extensions_EnumFlagIndexer_1">EnumFlagIndexer(TEnum)</a> to the value of enumerated type E.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.4
 
 ## Syntax
 

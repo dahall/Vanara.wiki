@@ -3,7 +3,7 @@
 
 Get binary image of the specified resource.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Resources">Vanara.Resources</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Resources">Vanara.Resources</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -23,10 +23,10 @@ Public Function GetResourceData (
 ) As Byte()
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Resources/ResourceFile.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Resources/ResourceFile.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>name</dt><dd>Type: SafeResourceId<br />The resource name.</dd><dt>resourceType</dt><dd>Type: ResourceType<br />Type of the resource.</dd></dl>
+&nbsp;<dl><dt>name</dt><dd>Type: <a href="T_Vanara_PInvoke_SafeResourceId">Vanara.PInvoke.SafeResourceId</a><br />The resource name.</dd><dt>resourceType</dt><dd>Type: <a href="T_Vanara_PInvoke_ResourceType">Vanara.PInvoke.ResourceType</a><br />Type of the resource.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">Byte</a>[]<br />Binary image of the resource.

@@ -3,7 +3,7 @@
 
 Draws the image from the specified *imageList* within the specified bounds on a glass background.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -30,7 +30,7 @@ Public Shared Sub DrawGlassImage (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/VisualStylesRendererExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/VisualStylesRendererExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>rnd</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s6tzc66d" target="_blank">System.Windows.Forms.VisualStyles.VisualStyleRenderer</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/s6tzc66d" target="_blank">VisualStyleRenderer</a> instance.</dd><dt>g</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ac148eb3" target="_blank">System.Drawing.Graphics</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/ac148eb3" target="_blank">Graphics</a> used to draw the image.</dd><dt>bounds</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">System.Drawing.Rectangle</a><br />A <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">Rectangle</a> in which the image is drawn.</dd><dt>imageList</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/syz61hka" target="_blank">System.Windows.Forms.ImageList</a><br />An <a href="http://msdn2.microsoft.com/en-us/library/syz61hka" target="_blank">ImageList</a> that contains the <a href="http://msdn2.microsoft.com/en-us/library/k7e7b2kd" target="_blank">Image</a> to draw.</dd><dt>imageIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The index of the <a href="http://msdn2.microsoft.com/en-us/library/k7e7b2kd" target="_blank">Image</a> within *imageList* to draw.</dd></dl>

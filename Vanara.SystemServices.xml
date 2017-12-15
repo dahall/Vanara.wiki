@@ -4,6 +4,70 @@
     <name>Vanara.SystemServices</name>
   </assembly>
   <members>
+    <member name="T:Vanara.Diagnostics.SystemShutdown">
+      <summary>Provides access to system shutdown, restart, lock and notifications.</summary>
+    </member>
+    <member name="M:Vanara.Diagnostics.SystemShutdown.AbortShutdown(System.String)">
+      <summary>Stops a system shutdown started by using the InitiateSystemShutdown function.</summary>
+      <param name="machineName">
+            String that specifies the network name of the computer where the shutdown is to be stopped. If NULL or an empty string, the function stops the
+            shutdown on the local computer.
+            </param>
+      <returns>0 on failure, non-zero for success</returns>
+    </member>
+    <member name="M:Vanara.Diagnostics.SystemShutdown.ExitWindows(Vanara.PInvoke.User32.ExitWindowsFlags,Vanara.PInvoke.SystemShutDownReason)">
+      <summary>
+            Logs off the current user, shuts down the system, or shuts down and restarts the system. It sends the WM_QUERYENDSESSION message to all applications to determine if they can be terminated.
+            </summary>
+      <param name="flags">Specifies the type of shutdown.</param>
+      <param name="reason">The reason for initiating the shutdown.</param>
+      <returns>If the function succeeds, the return value is nonzero.<br></br><br>If the function fails, the return value is zero. To get extended error information, call Marshal.GetLastWin32Error.</br></returns>
+    </member>
+    <member name="M:Vanara.Diagnostics.SystemShutdown.InitiateShutdown(System.String,System.String,System.Nullable{System.TimeSpan},System.Boolean,System.Boolean,Vanara.PInvoke.SystemShutDownReason)">
+      <summary>Initiates a shutdown and optional restart of the specified computer.</summary>
+      <param name="machineName">
+            String that specifies the network name of the computer to shut down. If NULL or an empty string, the function shuts down the local computer.
+            </param>
+      <param name="message">String that specifies a message to display in the shutdown dialog box. This parameter can be NULL if no message is required.</param>
+      <param name="timeout">
+            Time that the shutdown dialog box should be displayed, in seconds. While this dialog box is displayed, shutdown can be stopped by the
+            AbortSystemShutdown function.
+            </param>
+      <param name="forceAppsClosed">
+            If this parameter is TRUE, applications with unsaved changes are to be forcibly closed. If this parameter is FALSE, the system displays a dialog box
+            instructing the user to close the applications.
+            </param>
+      <param name="rebootAfterShutdown">
+            If this parameter is TRUE, the computer is to restart immediately after shutting down. If this parameter is FALSE, the system flushes all caches to
+            disk and clears the screen.
+            </param>
+      <param name="reason">Reason for initiating the shutdown. This parameter must be one of the system shutdown reason codes.</param>
+      <returns>0 on failure, non-zero for success</returns>
+    </member>
+    <member name="M:Vanara.Diagnostics.SystemShutdown.InitiateShutdown(System.String,System.String,System.TimeSpan,Vanara.PInvoke.AdvApi32.ShutdownFlags,Vanara.PInvoke.SystemShutDownReason)">
+      <summary>
+            Initiates a shutdown and restart of the specified computer, and restarts any applications that have been registered for restart.
+            </summary>
+      <param name="machineName">The name of the computer to be shut down. If the value of this parameter is NULL, the local computer is shut down.</param>
+      <param name="message">The message to be displayed in the interactive shutdown dialog box.</param>
+      <param name="gracePeriod">The number of seconds to wait before shutting down the computer. If the value of this parameter is zero, the computer is shut down immediately. This value is limited to MAX_SHUTDOWN_TIMEOUT.
+            <para>If the value of this parameter is greater than zero, and the dwShutdownFlags parameter specifies the flag SHUTDOWN_GRACE_OVERRIDE, the function fails and returns the error code ERROR_BAD_ARGUMENTS.</para></param>
+      <param name="flags">One or more bit flags that specify options for the shutdown.</param>
+      <param name="reason">The reason for initiating the shutdown. This parameter must be one of the system shutdown reason codes. If this parameter is zero, the default is an undefined shutdown that is logged as "No title for this reason could be found". By default, it is also an unplanned shutdown. Depending on how the system is configured, an unplanned shutdown triggers the creation of a file that contains the system state information, which can delay shutdown. Therefore, do not use zero for this parameter.</param>
+    </member>
+    <member name="M:Vanara.Diagnostics.SystemShutdown.LockWorkStation">
+      <summary>
+            Locks the workstation's display, protecting it from unauthorized use.
+            </summary>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:Vanara.Diagnostics.SystemShutdown.LockWorkStation</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
     <member name="T:Vanara.Extensions.FileInfoExtension">
       <summary>
         <markup>
@@ -849,6 +913,240 @@
           </include>
         </markup>
       </summary>
+    </member>
+    <member name="T:Vanara.Network.NetworkConnection">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>T:Vanara.Network.NetworkConnection</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkConnection.AdapterId">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkConnection.AdapterId</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkConnection.ConnectionId">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkConnection.ConnectionId</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkConnection.Connectivity">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkConnection.Connectivity</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkConnection.DomainType">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkConnection.DomainType</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkConnection.IsConnected">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkConnection.IsConnected</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkConnection.IsConnectedToInternet">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkConnection.IsConnectedToInternet</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="T:Vanara.Network.NetworkListManager">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>T:Vanara.Network.NetworkListManager</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkListManager.Connectivity">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkListManager.Connectivity</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkListManager.IsConnected">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkListManager.IsConnected</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkListManager.IsConnectedToInternet">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkListManager.IsConnectedToInternet</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkListManager.NetworkConnections">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkListManager.NetworkConnections</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkListManager.Networks">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkListManager.Networks</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="T:Vanara.Network.NetworkListManager.IEnumerableList`2">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>T:Vanara.Network.NetworkListManager.IEnumerableList`2</parameter>
+          </include>
+        </markup>
+      </summary>
+      <typeparam name="T">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>typeparam</parameter>
+            <parameter>T</parameter>
+            <parameter>T:Vanara.Network.NetworkListManager.IEnumerableList`2</parameter>
+          </include>
+        </markup>
+      </typeparam>
+      <typeparam name="TLookup">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>typeparam</parameter>
+            <parameter>TLookup</parameter>
+            <parameter>T:Vanara.Network.NetworkListManager.IEnumerableList`2</parameter>
+          </include>
+        </markup>
+      </typeparam>
+    </member>
+    <member name="P:Vanara.Network.NetworkListManager.IEnumerableList`2.Item(`1)">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkListManager.IEnumerableList`2.Item(`1)</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkListManager.IEnumerableList`2.Length">
+      <summary>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>summary</parameter>
+            <parameter>P:Vanara.Network.NetworkListManager.IEnumerableList`2.Length</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="T:Vanara.Network.NetworkProfile">
+      <summary>
+            Represents a wireless network profile
+            </summary>
+    </member>
+    <member name="M:Vanara.Network.NetworkProfile.#ctor(System.Guid,System.String)">
+      <summary>
+            Initializes a new instance of the <see cref="T:Vanara.Network.NetworkProfile" /> class using the GUID of the network profile.
+            </summary>
+      <param name="guid">The GUID of the network profile.</param>
+      <param name="name">The name of the network profile.</param>
+    </member>
+    <member name="M:Vanara.Network.NetworkProfile.Equals(System.Object)">
+      <summary>
+            Determines whether the specified <see cref="T:System.Object" /> is equal to this instance.
+            </summary>
+      <param name="obj">The <see cref="T:System.Object" /> to compare with this instance.</param>
+      <returns>
+        <c>true</c> if the specified <see cref="T:System.Object" /> is equal to this instance; otherwise, <c>false</c>.
+            </returns>
+      <exception cref="T:System.NullReferenceException">
+            The <paramref name="obj" /> parameter is null.
+            </exception>
+    </member>
+    <member name="M:Vanara.Network.NetworkProfile.GetAllLocalProfiles">
+      <summary>
+            Gets all local profiles.
+            </summary>
+      <returns>Array of <see cref="T:Vanara.Network.NetworkProfile" /> objects.</returns>
+    </member>
+    <member name="M:Vanara.Network.NetworkProfile.GetHashCode">
+      <summary>
+            Returns a hash code for this instance.
+            </summary>
+      <returns>
+            A hash code for this instance, suitable for use in hashing algorithms and data structures like a hash table. 
+            </returns>
+    </member>
+    <member name="P:Vanara.Network.NetworkProfile.Id">
+      <summary>
+            Gets the GUID of the profile.
+            </summary>
+    </member>
+    <member name="P:Vanara.Network.NetworkProfile.Name">
+      <summary>
+            Gets the name of the profile.
+            </summary>
+    </member>
+    <member name="M:Vanara.Network.NetworkProfile.ToString">
+      <summary>
+            Returns a <see cref="T:System.String" /> that represents this instance.
+            </summary>
+      <returns>
+            A <see cref="T:System.String" /> that represents this instance.
+            </returns>
     </member>
   </members>
 </doc>

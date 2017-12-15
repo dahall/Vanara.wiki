@@ -3,7 +3,7 @@
 
 Logs off the current user, shuts down the system, or shuts down and restarts the system. It sends the WM_QUERYENDSESSION message to all applications to determine if they can be terminated.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Diagnostics">Vanara.Diagnostics</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Diagnostics">Vanara.Diagnostics</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -23,10 +23,10 @@ Public Shared Function ExitWindows (
 ) As Boolean
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Diagnostics/SystemShutdown.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Diagnostics/SystemShutdown.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
-&nbsp;<dl><dt>flags (Optional)</dt><dd>Type: ExitWindowsFlags<br />Specifies the type of shutdown.</dd><dt>reason (Optional)</dt><dd>Type: SystemShutDownReason<br />The reason for initiating the shutdown.</dd></dl>
+&nbsp;<dl><dt>flags (Optional)</dt><dd>Type: ExitWindowsFlags<br />Specifies the type of shutdown.</dd><dt>reason (Optional)</dt><dd>Type: <a href="T_Vanara_PInvoke_SystemShutDownReason">Vanara.PInvoke.SystemShutDownReason</a><br />The reason for initiating the shutdown.</dd></dl>
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a><br />If the function succeeds, the return value is nonzero.<br /><br>If the function fails, the return value is zero. To get extended error information, call Marshal.GetLastWin32Error.</br>

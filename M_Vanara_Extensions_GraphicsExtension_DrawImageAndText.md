@@ -3,7 +3,7 @@
 
 A method used to draw standard Image and Text content with standard layout options.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -46,7 +46,7 @@ Public Shared Sub DrawImageAndText (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/GraphicsExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/GraphicsExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>graphics</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ac148eb3" target="_blank">System.Drawing.Graphics</a><br />The Graphics object on which to draw.</dd><dt>bounds</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">System.Drawing.Rectangle</a><br />The bounding Rectangle within which to draw.</dd><dt>text</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The text to draw.</dd><dt>font</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/hcb9kaf8" target="_blank">System.Drawing.Font</a><br />The font used to draw text.</dd><dt>image</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/k7e7b2kd" target="_blank">System.Drawing.Image</a><br />The image to draw (this may be null).</dd><dt>textAlignment</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/7ded0ec2" target="_blank">System.Drawing.ContentAlignment</a><br />The vertical and horizontal alignment of the text.</dd><dt>imageAlignment</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/7ded0ec2" target="_blank">System.Drawing.ContentAlignment</a><br />The vertical and horizontal alignment of the image.</dd><dt>textImageRelation</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s020taz2" target="_blank">System.Windows.Forms.TextImageRelation</a><br />The placement of the image and text relative to each other.</dd><dt>textColor</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">System.Drawing.Color</a><br />The color to draw the text.</dd><dt>wordWrap</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />set true if text should wrap.</dd><dt>glowSize</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The size in pixels of the glow around text.</dd><dt>enabled (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />Set false to draw image grayed out.</dd><dt>format (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/63ykz3w5" target="_blank">System.Windows.Forms.TextFormatFlags</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/63ykz3w5" target="_blank">TextFormatFlags</a> used to format the text.</dd></dl>

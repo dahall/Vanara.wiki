@@ -3,7 +3,7 @@
 
 Assigns the image at the specified index as an overlay and returns is overlay index.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -24,7 +24,7 @@ Public Shared Function SetImageIndexAsOverlay (
 ) As Integer
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/ImageListExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/ImageListExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>imageList</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/syz61hka" target="_blank">System.Windows.Forms.ImageList</a><br />The image list.</dd><dt>imageIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />Index of the image within the ImageList.</dd></dl>

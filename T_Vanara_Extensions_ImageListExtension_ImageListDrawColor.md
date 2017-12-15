@@ -3,7 +3,7 @@
 
 Draw color with options for <a href="M_Vanara_Extensions_ImageListExtension_Draw">Draw(ImageList, Graphics, Rectangle, Int32, ImageListExtension.ImageListDrawColor, ImageListExtension.ImageListDrawColor, IMAGELISTDRAWFLAGS, Int32)</a> method.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -17,7 +17,7 @@ public struct ImageListDrawColor
 Public Structure ImageListDrawColor
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/ImageListExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/ImageListExtension.cs" title="View the source code">View Source</a><br />
 The ImageListExtension.ImageListDrawColor type exposes the following members.
 
 

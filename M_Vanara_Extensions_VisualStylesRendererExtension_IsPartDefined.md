@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.VisualStylesRendererExtension.IsPartDefined(System.Windows.Forms.VisualStyles.VisualStyleRenderer,System.Int32,System.Int32)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -26,7 +26,7 @@ Public Shared Function IsPartDefined (
 ) As Boolean
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/VisualStylesRendererExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/VisualStylesRendererExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>rnd</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s6tzc66d" target="_blank">System.Windows.Forms.VisualStyles.VisualStyleRenderer</a><br />\[Missing <param name="rnd"/> documentation for "M:Vanara.Extensions.VisualStylesRendererExtension.IsPartDefined(System.Windows.Forms.VisualStyles.VisualStyleRenderer,System.Int32,System.Int32)"\]</dd><dt>part</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="part"/> documentation for "M:Vanara.Extensions.VisualStylesRendererExtension.IsPartDefined(System.Windows.Forms.VisualStyles.VisualStyleRenderer,System.Int32,System.Int32)"\]</dd><dt>state</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="state"/> documentation for "M:Vanara.Extensions.VisualStylesRendererExtension.IsPartDefined(System.Windows.Forms.VisualStyles.VisualStyleRenderer,System.Int32,System.Int32)"\]</dd></dl>

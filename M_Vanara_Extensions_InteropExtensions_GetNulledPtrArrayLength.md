@@ -3,7 +3,7 @@
 
 Gets the length of a null terminated array of pointers.
 &nbsp;<table><tr><th>![Caution](media/AlertCaution.png) Caution</th></tr><tr><td>This is a very dangerous function and can result in memory access errors if the *lptr* does not point to a null-terminated array of pointers.</td></tr></table>&nbsp;
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.4
 
 ## Syntax
 

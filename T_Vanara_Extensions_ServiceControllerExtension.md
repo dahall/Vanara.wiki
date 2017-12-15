@@ -6,7 +6,7 @@
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Vanara.Extensions.ServiceControllerExtension<br />
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -21,7 +21,7 @@ public static class ServiceControllerExtension
 Public NotInheritable Class ServiceControllerExtension
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/System/ServiceControllerExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Extensions/ServiceControllerExtension.cs" title="View the source code">View Source</a><br />
 The ServiceControllerExtension type exposes the following members.
 
 

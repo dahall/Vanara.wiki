@@ -1,0 +1,30 @@
+# PRECT.Height Property 
+ 
+
+Gets or sets the height of this <a href="T_Vanara_PInvoke_PRECT">PRECT</a> structure.
+
+**Namespace:**&nbsp;<a href="N_Vanara_PInvoke">Vanara.PInvoke</a><br />**Assembly:**&nbsp;Vanara.PInvoke.Shared (in Vanara.PInvoke.Shared.dll) Version: 1.0.4
+
+## Syntax
+
+**C#**<br />
+``` C#
+public int Height { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property Height As Integer
+	Get
+	Set
+```
+
+
+#### Property Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">Int32</a><br />The height of this <a href="T_Vanara_PInvoke_PRECT">PRECT</a> structure. The default is 0.
+
+## See Also
+
+
+#### Reference
+<a href="T_Vanara_PInvoke_PRECT">PRECT Class</a><br /><a href="N_Vanara_PInvoke">Vanara.PInvoke Namespace</a><br />

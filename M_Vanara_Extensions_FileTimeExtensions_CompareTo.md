@@ -3,7 +3,7 @@
 
 Compares two instances of <a href="http://msdn2.microsoft.com/en-us/library/sebaea1s" target="_blank">FILETIME</a> and returns an integer that indicates whether the first instance is earlier than, the same as, or later than the second instance.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.4
 
 ## Syntax
 

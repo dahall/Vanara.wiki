@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Windows.Shell.PropertyStore.GetEnumerator"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Windows_Shell">Vanara.Windows.Shell</a><br />**Assembly:**&nbsp;Vanara.Windows.Shell (in Vanara.Windows.Shell.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -17,7 +17,7 @@ public IEnumerator<KeyValuePair<PROPERTYKEY, Object>> GetEnumerator()
 Public Function GetEnumerator As IEnumerator(Of KeyValuePair(Of PROPERTYKEY, Object))
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Controls/PropertyStore.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/Windows.Shell/PropertyStore.cs" title="View the source code">View Source</a><br />
 
 #### Return Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/78dfe2yb" target="_blank">IEnumerator</a>(<a href="http://msdn2.microsoft.com/en-us/library/5tbh8a42" target="_blank">KeyValuePair</a>(PROPERTYKEY, <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>))<br />\[Missing <returns> documentation for "M:Vanara.Windows.Shell.PropertyStore.GetEnumerator"\]

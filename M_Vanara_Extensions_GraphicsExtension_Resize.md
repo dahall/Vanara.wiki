@@ -3,7 +3,7 @@
 
 Resize the image to the specified width and height.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -28,7 +28,7 @@ Public Shared Function Resize (
 ) As Bitmap
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/GraphicsExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/GraphicsExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>image</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/k7e7b2kd" target="_blank">System.Drawing.Image</a><br />The image to resize.</dd><dt>width</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The width to resize to.</dd><dt>height</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The height to resize to.</dd><dt>mode (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ctsa3xwk" target="_blank">System.Drawing.Drawing2D.InterpolationMode</a><br />The interpolation mode to use in the resampling.</dd></dl>

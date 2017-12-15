@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.TextBoxExtension.SetCustomAutoCompleteList(System.Windows.Forms.TextBox,System.Collections.Generic.IList{System.String},Vanara.Extensions.TextBoxExtension.AutoCompleteOptions)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -26,7 +26,7 @@ Public Shared Sub SetCustomAutoCompleteList (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/TextBoxExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/TextBoxExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>textBox</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/48deaakc" target="_blank">System.Windows.Forms.TextBox</a><br />\[Missing <param name="textBox"/> documentation for "M:Vanara.Extensions.TextBoxExtension.SetCustomAutoCompleteList(System.Windows.Forms.TextBox,System.Collections.Generic.IList{System.String},Vanara.Extensions.TextBoxExtension.AutoCompleteOptions)"\]</dd><dt>items</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(<a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a>)<br />\[Missing <param name="items"/> documentation for "M:Vanara.Extensions.TextBoxExtension.SetCustomAutoCompleteList(System.Windows.Forms.TextBox,System.Collections.Generic.IList{System.String},Vanara.Extensions.TextBoxExtension.AutoCompleteOptions)"\]</dd><dt>options (Optional)</dt><dd>Type: <a href="T_Vanara_Extensions_TextBoxExtension_AutoCompleteOptions">Vanara.Extensions.TextBoxExtension.AutoCompleteOptions</a><br />\[Missing <param name="options"/> documentation for "M:Vanara.Extensions.TextBoxExtension.SetCustomAutoCompleteList(System.Windows.Forms.TextBox,System.Collections.Generic.IList{System.String},Vanara.Extensions.TextBoxExtension.AutoCompleteOptions)"\]</dd></dl>

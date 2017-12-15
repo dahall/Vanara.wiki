@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.TextBoxExtension.SetCueBanner(System.Windows.Forms.TextBox,System.String,System.Boolean)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -26,7 +26,7 @@ Public Shared Sub SetCueBanner (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/TextBoxExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/TextBoxExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>textBox</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/48deaakc" target="_blank">System.Windows.Forms.TextBox</a><br />\[Missing <param name="textBox"/> documentation for "M:Vanara.Extensions.TextBoxExtension.SetCueBanner(System.Windows.Forms.TextBox,System.String,System.Boolean)"\]</dd><dt>cueBannerText</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="cueBannerText"/> documentation for "M:Vanara.Extensions.TextBoxExtension.SetCueBanner(System.Windows.Forms.TextBox,System.String,System.Boolean)"\]</dd><dt>retainOnFocus (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="retainOnFocus"/> documentation for "M:Vanara.Extensions.TextBoxExtension.SetCueBanner(System.Windows.Forms.TextBox,System.String,System.Boolean)"\]</dd></dl>

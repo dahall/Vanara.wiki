@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "P:Vanara.Network.NetworkListManager.IsConnected"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -18,7 +18,7 @@ Public Shared ReadOnly Property IsConnected As Boolean
 	Get
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Network/NetworkListManager.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Network/NetworkListManager.cs" title="View the source code">View Source</a><br />
 
 #### Property Value
 Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">Boolean</a>

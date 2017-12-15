@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_Vanara_Security_AuthenticationBuffer">AuthenticationBuffer</a> class
 
-**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -23,7 +23,7 @@ Public Sub New (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/AuthenticationBuffer.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Dialogs/CredentialsDialog/AuthenticationBuffer.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>authBuffer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5he14kz8" target="_blank">System.IntPtr</a><br />\[Missing <param name="authBuffer"/> documentation for "M:Vanara.Security.AuthenticationBuffer.#ctor(System.IntPtr,System.Int32)"\]</dd><dt>authBufferSize</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />\[Missing <param name="authBufferSize"/> documentation for "M:Vanara.Security.AuthenticationBuffer.#ctor(System.IntPtr,System.Int32)"\]</dd></dl>

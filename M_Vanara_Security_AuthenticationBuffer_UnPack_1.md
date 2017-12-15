@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Security.AuthenticationBuffer.UnPack(System.Boolean,System.String@,System.String@,System.String@)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Security">Vanara.Security</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -27,7 +27,7 @@ Public Sub UnPack (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/AuthenticationBuffer.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Dialogs/CredentialsDialog/AuthenticationBuffer.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>decryptProtectedCredentials</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />\[Missing <param name="decryptProtectedCredentials"/> documentation for "M:Vanara.Security.AuthenticationBuffer.UnPack(System.Boolean,System.String@,System.String@,System.String@)"\]</dd><dt>userName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="userName"/> documentation for "M:Vanara.Security.AuthenticationBuffer.UnPack(System.Boolean,System.String@,System.String@,System.String@)"\]</dd><dt>domainName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="domainName"/> documentation for "M:Vanara.Security.AuthenticationBuffer.UnPack(System.Boolean,System.String@,System.String@,System.String@)"\]</dd><dt>password</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />\[Missing <param name="password"/> documentation for "M:Vanara.Security.AuthenticationBuffer.UnPack(System.Boolean,System.String@,System.String@,System.String@)"\]</dd></dl>

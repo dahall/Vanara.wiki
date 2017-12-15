@@ -3,7 +3,7 @@
 
 Draws glowing text in the specified bounding rectangle with the option of overriding text color and applying other text formatting.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -36,7 +36,7 @@ Public Shared Sub DrawGlowingText (
 )
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/VisualStylesRendererExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/VisualStylesRendererExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>rnd</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s6tzc66d" target="_blank">System.Windows.Forms.VisualStyles.VisualStyleRenderer</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/s6tzc66d" target="_blank">VisualStyleRenderer</a> instance.</dd><dt>dc</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/43zaxb10" target="_blank">System.Drawing.IDeviceContext</a><br />The <a href="http://msdn2.microsoft.com/en-us/library/43zaxb10" target="_blank">IDeviceContext</a> used to draw the text.</dd><dt>bounds</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">System.Drawing.Rectangle</a><br />A <a href="http://msdn2.microsoft.com/en-us/library/1zk39146" target="_blank">Rectangle</a> in which the text is drawn.</dd><dt>text</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The text to draw.</dd><dt>font</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/hcb9kaf8" target="_blank">System.Drawing.Font</a><br />Optional font override.</dd><dt>color</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">System.Nullable</a>(<a href="http://msdn2.microsoft.com/en-us/library/14w97wkc" target="_blank">Color</a>)<br />Optionally, the color to draw text in overriding the default color for the theme.</dd><dt>flags (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/63ykz3w5" target="_blank">System.Windows.Forms.TextFormatFlags</a><br />A bitwise combination of the <a href="http://msdn2.microsoft.com/en-us/library/63ykz3w5" target="_blank">TextFormatFlags</a> values.</dd><dt>glowSize (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The size of the glow.</dd></dl>

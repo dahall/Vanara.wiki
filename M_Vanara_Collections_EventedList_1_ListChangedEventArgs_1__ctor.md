@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_Vanara_Collections_EventedList_1_ListChangedEventArgs_1">EventedList(T).ListChangedEventArgs(T)</a> class.
 
-**Namespace:**&nbsp;<a href="N_Vanara_Collections">Vanara.Collections</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Collections">Vanara.Collections</a><br />**Assembly:**&nbsp;Vanara.Core (in Vanara.Core.dll) Version: 1.0.4
 
 ## Syntax
 

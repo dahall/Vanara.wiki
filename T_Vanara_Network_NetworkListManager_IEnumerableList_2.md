@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "T:Vanara.Network.NetworkListManager.IEnumerableList`2"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Network">Vanara.Network</a><br />**Assembly:**&nbsp;Vanara.SystemServices (in Vanara.SystemServices.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -20,7 +20,7 @@ Public Interface IEnumerableList(Of T, In TLookup)
 	Inherits IEnumerable(Of T), IEnumerable
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Network/NetworkListManager.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/System/Network/NetworkListManager.cs" title="View the source code">View Source</a><br />
 
 #### Type Parameters
 &nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "T:Vanara.Network.NetworkListManager.IEnumerableList`2"\]</dd><dt>TLookup</dt><dd>\[Missing <typeparam name="TLookup"/> documentation for "T:Vanara.Network.NetworkListManager.IEnumerableList`2"\]</dd></dl>&nbsp;

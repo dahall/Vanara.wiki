@@ -3,7 +3,7 @@
 
 \[Missing <summary> documentation for "M:Vanara.Extensions.VisualStylesRendererExtension.GetMargins2(System.Windows.Forms.VisualStyles.VisualStyleRenderer,System.Drawing.IDeviceContext,System.Windows.Forms.VisualStyles.MarginProperty)"\]
 
-**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.UI (in Vanara.UI.dll) Version: 1.0.3
+**Namespace:**&nbsp;<a href="N_Vanara_Extensions">Vanara.Extensions</a><br />**Assembly:**&nbsp;Vanara.Windows.Forms (in Vanara.Windows.Forms.dll) Version: 1.0.4
 
 ## Syntax
 
@@ -26,7 +26,7 @@ Public Shared Function GetMargins2 (
 ) As Padding
 ```
 
-<a href="https://github.com/dahall/Vanara/blob/master/src/UI/Extensions/VisualStylesRendererExtension.cs" title="View the source code">View Source</a><br />
+<a href="https://github.com/dahall/Vanara/blob/master/src/WIndows.Forms/Extensions/VisualStylesRendererExtension.cs" title="View the source code">View Source</a><br />
 
 #### Parameters
 &nbsp;<dl><dt>rnd</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s6tzc66d" target="_blank">System.Windows.Forms.VisualStyles.VisualStyleRenderer</a><br />\[Missing <param name="rnd"/> documentation for "M:Vanara.Extensions.VisualStylesRendererExtension.GetMargins2(System.Windows.Forms.VisualStyles.VisualStyleRenderer,System.Drawing.IDeviceContext,System.Windows.Forms.VisualStyles.MarginProperty)"\]</dd><dt>dc (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/43zaxb10" target="_blank">System.Drawing.IDeviceContext</a><br />\[Missing <param name="dc"/> documentation for "M:Vanara.Extensions.VisualStylesRendererExtension.GetMargins2(System.Windows.Forms.VisualStyles.VisualStyleRenderer,System.Drawing.IDeviceContext,System.Windows.Forms.VisualStyles.MarginProperty)"\]</dd><dt>prop (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/cdxfefc5" target="_blank">System.Windows.Forms.VisualStyles.MarginProperty</a><br />\[Missing <param name="prop"/> documentation for "M:Vanara.Extensions.VisualStylesRendererExtension.GetMargins2(System.Windows.Forms.VisualStyles.VisualStyleRenderer,System.Drawing.IDeviceContext,System.Windows.Forms.VisualStyles.MarginProperty)"\]</dd></dl>
