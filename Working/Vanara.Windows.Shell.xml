@@ -1,0 +1,1669 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Vanara.Windows.Shell</name>
+    </assembly>
+    <members>
+        <member name="T:Vanara.Windows.Shell.ControlPanel">
+            <summary>Provides a means to open Control Panel items and get their paths.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ControlPanel.GetPath(Vanara.PInvoke.Shell32.ControlPanelItem)">
+            <summary>Gets the path of a Control Panel item.</summary>
+            <param name="item">The Control Panel item.</param>
+            <returns>The path.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ControlPanel.GetPath(System.Guid)">
+            <summary>Gets the path of a Control Panel GUID.</summary>
+            <param name="item">The Control Panel GUID.</param>
+            <returns>The path.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ControlPanel.Open(Vanara.PInvoke.Shell32.ControlPanelItem,System.String)">
+            <summary>Opens the specified Control Panel item.</summary>
+            <param name="item">The Control Panel item.</param>
+            <param name="page">Optional. The Control Panel page.</param>
+            <exception cref="T:System.ArgumentOutOfRangeException">page</exception>
+        </member>
+        <member name="T:Vanara.Windows.Shell.IconLocation">
+            <summary>Wraps the icon location string used by some Shell classes.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.IconLocation.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.IconLocation"/> class.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.IconLocation.#ctor(System.String,System.Int32)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.IconLocation"/> class.</summary>
+            <param name="module">The module file name.</param>
+            <param name="resourceIdOrIndex">If this number is positive, this is the index of the resource in the module file. If negative, the absolute value of the number is the resource ID of the icon in the module file.</param>
+        </member>
+        <member name="P:Vanara.Windows.Shell.IconLocation.Icon">
+            <summary>Gets the icon referred to by this instance.</summary>
+            <value>The icon.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.IconLocation.IsValid">
+            <summary>Returns true if this location is valid.</summary>
+            <value><c>true</c> if this location is valid; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.IconLocation.ModuleFileName">
+            <summary>Gets or sets the module file name.</summary>
+            <value>The module file name.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.IconLocation.ResourceId">
+            <summary>Gets or sets the resource index or resource ID.</summary>
+            <value>If this number is positive, this is the index of the resource in the module file. If negative, the absolute value of the number is the resource ID of the icon in the module file.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.IconLocation.StringValue">
+            <summary>Gets the string value.</summary>
+            <value>The string value.</value>
+        </member>
+        <member name="M:Vanara.Windows.Shell.IconLocation.TryParse(System.String,Vanara.Windows.Shell.IconLocation@)">
+            <summary>Tries to parse the specified string to create a <see cref="T:Vanara.Windows.Shell.IconLocation"/> instance.</summary>
+            <param name="value">The string representation in the format of either "ModuleFileName,ResourceIndex" or "ModuleFileName,-ResourceID".</param>
+            <param name="loc">The resulting <see cref="T:Vanara.Windows.Shell.IconLocation"/> instance on success.</param>
+            <returns><c>true</c> if successfully parsed.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.IconLocation.ToString">
+            <summary>Returns a <see cref="T:System.String" /> that represents this instance.</summary>
+            <returns>A <see cref="T:System.String" /> that represents this instance.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.IconLocation.GetClonedIcon(System.IntPtr)">
+            <summary>Gets an <see cref="T:System.Drawing.Icon"/> from an icon handle.</summary>
+            <param name="hIcon">The icon handle.</param>
+            <returns>An <see cref="T:System.Drawing.Icon"/> instance.</returns>
+        </member>
+        <member name="F:Vanara.Windows.Shell.PropertyDescription.iDesc">
+            <summary>The IPropertyDescription object.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.PropertyDescription.iDesc2">
+            <summary>The IPropertyDescription2 object.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.PropertyDescription.key">
+            <summary>The property key for this property.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.PropertyDescription.typeList">
+            <summary>Gets the type list.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.#ctor(Vanara.PInvoke.Ole32.PROPERTYKEY)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.PropertyDescription"/> class.</summary>
+            <param name="propkey">A valid <see cref="T:Vanara.PInvoke.Ole32.PROPERTYKEY"/>.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.#ctor(Vanara.PInvoke.PropSys.IPropertyDescription)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.PropertyDescription"/> class.</summary>
+            <param name="propertyDescription">The property description.</param>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.AggregationType">
+            <summary>Gets a value that describes how the property values are displayed when multiple items are selected in the UI.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.CanonicalName">
+            <summary>Gets the case-sensitive name by which a property is known to the system, regardless of its localized name.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.ColumnState">
+            <summary>Gets the column state flag, which describes how the property should be treated by interfaces or APIs that use this flag.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.ConditionType">
+            <summary>Gets the condition type and default condition operation to use when displaying the property in the query builder UI. This influences the list of predicate conditions (for example, equals, less than, and contains) that are shown for this property.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.DefaultColumnWidth">
+            <summary>Gets the default column width of the property in a list view.</summary>
+            <returns>A pointer to the column width value, in characters.</returns>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.DisplayName">
+            <summary>Gets the display name of the property as it is shown in any UI.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.DisplayType">
+            <summary>Gets the current data type used to display the property.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.EditInvitation">
+            <summary>Gets the text used in edit controls hosted in various dialog boxes.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.GroupingRange">
+            <summary>Gets the grouping method to be used when a view is grouped by a property, and retrieves the grouping type.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.PropertyKey">
+            <summary>Gets a structure that acts as a property's unique identifier.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.PropertyType">
+            <summary>Gets the variant type of the property. If the type cannot be determined, this property returns <c>null</c>.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.RelativeDescriptionType">
+            <summary>Gets the relative description type for a property description.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.SortDescription">
+            <summary>Gets the current sort description flags for the property, which indicate the particular wordings of sort offerings.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.TypeFlags">
+            <summary>Gets a set of flags that describe the uses and capabilities of the property.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescription.ViewFlags">
+            <summary>Gets the current set of flags governing the property's view.</summary>
+            <returns>When this method returns, contains a pointer to a value that includes one or more of the following flags. See PROPDESC_VIEW_FLAGS for valid values.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.CoerceToCanonicalValue(Vanara.PInvoke.Ole32.PROPVARIANT)">
+            <summary>Coerces the value to the canonical value, according to the property description.</summary>
+            <param name="propvar">On entry, contains a PROPVARIANT that contains the original value. When this method returns, contains the canonical value.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.Dispose">
+            <summary>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.FormatForDisplay(System.Object,Vanara.PInvoke.PropSys.PROPDESC_FORMAT_FLAGS)">
+            <summary>Gets a formatted string representation of a property value.</summary>
+            <param name="obj">A object that contains the type and value of the property.</param>
+            <param name="pdfFlags">One or more of the PROPDESC_FORMAT_FLAGS flags, which are either bitwise or multiple values, that indicate the property string format.</param>
+            <returns>The formatted value.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.FormatForDisplay(Vanara.PInvoke.Ole32.PROPVARIANT,Vanara.PInvoke.PropSys.PROPDESC_FORMAT_FLAGS)">
+            <summary>Gets a formatted string representation of a property value.</summary>
+            <param name="obj">A object that contains the type and value of the property.</param>
+            <param name="pdfFlags">One or more of the PROPDESC_FORMAT_FLAGS flags, which are either bitwise or multiple values, that indicate the property string format.</param>
+            <returns>The formatted value.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.GetImageLocationForValue(System.Object)">
+            <summary>Gets the image location for a value.</summary>
+            <param name="obj">The value.</param>
+            <returns>An IconLocation for the image associated with the property value.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.GetRelativeDescription(System.Object,System.Object)">
+            <summary>Compares two property values in the manner specified by the property description. Returns two display strings that describe how the two properties compare.</summary>
+            <param name="obj1">An object for the first property.</param>
+            <param name="obj2">An object for the second property.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.GetSortDescriptionLabel(System.Boolean)">
+            <summary>Gets the localized display string that describes the current sort order.</summary>
+            <param name="descending">TRUE if ppszDescription should reference the string "Z on top"; FALSE to reference the string "A on top".</param>
+            <returns>When this method returns, contains the address of a pointer to the sort description as a null-terminated Unicode string.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.IsValueCanonical(Vanara.PInvoke.Ole32.PROPVARIANT)">
+            <summary>Gets a value that indicates whether a property is canonical according to the definition of the property description.</summary>
+            <param name="propvar">A PROPVARIANT that contains the type and value of the property.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescription.ToString">
+            <summary>Returns a <see cref="T:System.String" /> that represents this instance.</summary>
+            <returns>A <see cref="T:System.String" /> that represents this instance.</returns>
+        </member>
+        <member name="T:Vanara.Windows.Shell.PropertyDescriptionList">
+            <summary>Exposes methods that extract information from a collection of property descriptions presented as a list.</summary>
+            <seealso cref="!:System.Collections.Generic.IReadOnlyList&lt;Vanara.Windows.Shell.PropertyDescription&gt;"/>
+            <seealso cref="T:System.IDisposable"/>
+        </member>
+        <member name="F:Vanara.Windows.Shell.PropertyDescriptionList.iList">
+            <summary>The IPropertyDescriptionList instance.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescriptionList.#ctor(Vanara.PInvoke.PropSys.IPropertyDescriptionList)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.PropertyDescriptionList"/> class.</summary>
+            <param name="list">The COM interface pointer.</param>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescriptionList.Count">
+            <summary>Gets the number of elements in the collection.</summary>
+            <value>The number of elements in the collection.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescriptionList.Item(System.Int32)">
+            <summary>Gets the <see cref="T:Vanara.Windows.Shell.PropertyDescription"/> at the specified index.</summary>
+            <value>The <see cref="T:Vanara.Windows.Shell.PropertyDescription"/>.</value>
+            <param name="index">The index.</param>
+            <returns>The <see cref="T:Vanara.Windows.Shell.PropertyDescription"/> at the specified index.</returns>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyDescriptionList.Item(Vanara.PInvoke.Ole32.PROPERTYKEY)">
+            <summary>Gets the <see cref="T:Vanara.Windows.Shell.PropertyDescription"/> for the specified key.</summary>
+            <value>The <see cref="T:Vanara.Windows.Shell.PropertyDescription"/>.</value>
+            <param name="index">The PROPERTYKEY.</param>
+            <returns>The <see cref="T:Vanara.Windows.Shell.PropertyDescription"/> for the specified key.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescriptionList.Dispose">
+            <summary>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescriptionList.GetEnumerator">
+            <summary>Returns an enumerator that iterates through the collection.</summary>
+            <returns>A <see cref="T:System.Collections.Generic.IEnumerator`1"/> that can be used to iterate through the collection.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescriptionList.System#Collections#IEnumerable#GetEnumerator">
+            <summary>Returns an enumerator that iterates through a collection.</summary>
+            <returns>An <see cref="T:System.Collections.IEnumerator"/> object that can be used to iterate through the collection.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyDescriptionList.Enum">
+            <summary>Enumerates through the items in this instance.</summary>
+            <returns>An <see cref="T:System.Collections.Generic.IEnumerable`1"/> for this list.</returns>
+        </member>
+        <member name="T:Vanara.Windows.Shell.PropertyType">
+            <summary>Exposes methods that extract data from enumeration information.</summary>
+            <seealso cref="T:System.IDisposable"/>
+        </member>
+        <member name="F:Vanara.Windows.Shell.PropertyType.iType">
+            <summary>The IPropertyEnumType instance.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.PropertyType.iType2">
+            <summary>The IPropertyEnumType2 instance.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyType.#ctor(Vanara.PInvoke.PropSys.IPropertyEnumType)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.PropertyType"/> class.</summary>
+            <param name="type">The IPropertyEnumType object.</param>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyType.DisplayText">
+            <summary>Gets the display text.</summary>
+            <value>The display text.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyType.EnumType">
+            <summary>Gets an enumeration type.</summary>
+            <value>The enumeration type.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyType.ImageReference">
+            <summary>Gets the image reference.</summary>
+            <value>The image reference.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyType.RangeMinValue">
+            <summary>Gets a minimum value.</summary>
+            <value>The minimum value.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyType.RangeSetValue">
+            <summary>Gets a set value.</summary>
+            <value>The set value.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyType.Value">
+            <summary>Gets a value.</summary>
+            <value>The value.</value>EnumType != PROPENUMTYPE.PET_DEFAULTVALUE ? 
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyType.Dispose">
+            <summary>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyType.ToString">
+            <summary>Returns a <see cref="T:System.String" /> that represents this instance.</summary>
+            <returns>A <see cref="T:System.String" /> that represents this instance.</returns>
+        </member>
+        <member name="T:Vanara.Windows.Shell.PropertyTypeList">
+            <summary>Exposes methods that enumerate the possible values for a property.</summary>
+            <seealso cref="!:System.Collections.Generic.IReadOnlyList&lt;Vanara.Windows.Shell.PropertyType&gt;"/>
+            <seealso cref="T:System.IDisposable"/>
+        </member>
+        <member name="F:Vanara.Windows.Shell.PropertyTypeList.iList">
+            <summary>The IPropertyEnumTypeList object.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyTypeList.#ctor(Vanara.PInvoke.PropSys.IPropertyEnumTypeList)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.PropertyTypeList"/> class.</summary>
+            <param name="list">The IPropertyEnumTypeList object.</param>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyTypeList.Count">
+            <summary>Gets the number of elements in the collection.</summary>
+            <value>The number of elements in the collection.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyTypeList.Item(System.Int32)">
+            <summary>Gets the <see cref="T:Vanara.Windows.Shell.PropertyType"/> at the specified index.</summary>
+            <value>The <see cref="T:Vanara.Windows.Shell.PropertyType"/>.</value>
+            <param name="index">The index.</param>
+            <returns>The <see cref="T:Vanara.Windows.Shell.PropertyType"/> at the specified index.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyTypeList.Dispose">
+            <summary>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyTypeList.IndexOf(System.Object)">
+            <summary>Determines the index of a specific item in the list.</summary>
+            <param name="obj">The object to locate in the list.</param>
+            <returns>The index of item if found in the list; otherwise, -1.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyTypeList.GetEnumerator">
+            <summary>Returns an enumerator that iterates through the collection.</summary>
+            <returns>
+            A <see cref="T:System.Collections.Generic.IEnumerator`1" /> that can be used to iterate through the collection.
+            </returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyTypeList.System#Collections#IEnumerable#GetEnumerator">
+            <summary>Returns an enumerator that iterates through a collection.</summary>
+            <returns>
+            An <see cref="T:System.Collections.IEnumerator" /> object that can be used to iterate through the collection.
+            </returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyTypeList.Enum">
+            <summary>Enumerates through the items in this instance.</summary>
+            <returns>An <see cref="T:System.Collections.Generic.IEnumerable`1"/> for this list.</returns>
+        </member>
+        <member name="T:Vanara.Windows.Shell.PropertyStore">
+            <summary>Encapsulates the IPropertyStore object.</summary>
+            <seealso cref="T:System.Collections.Generic.IDictionary`2"/>
+            <seealso cref="T:System.IDisposable"/>
+        </member>
+        <member name="F:Vanara.Windows.Shell.PropertyStore.iprops">
+            <summary>The IPropertyStore instance. This can be null.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.PropertyStore"/> class.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.#ctor(Vanara.PInvoke.PropSys.IPropertyStore)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.PropertyStore"/> class.</summary>
+            <param name="ps">The ps.</param>
+        </member>
+        <member name="E:Vanara.Windows.Shell.PropertyStore.PropertyChanged">
+            <summary>Occurs when a property value changes.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyStore.Count">
+            <summary>Gets the number of properties in the current property store.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyStore.IsDirty">
+            <summary>Gets or sets a value indicating whether this property store has uncommitted changes.</summary>
+            <value><c>true</c> if this instance is dirty; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyStore.IsReadOnly">
+            <summary>Gets a value indicating whether the <see cref="T:System.Collections.Generic.ICollection`1"/> is read-only.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyStore.Keys">
+            <summary>Gets an <see cref="T:System.Collections.Generic.ICollection`1"/> containing the keys of the <see cref="T:System.Collections.Generic.IDictionary`2"/>.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyStore.Values">
+            <summary>Gets an <see cref="T:System.Collections.Generic.ICollection`1"/> containing the values in the <see cref="T:System.Collections.Generic.IDictionary`2"/>.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyStore.Item(System.String)">
+            <summary>Gets or sets the value of the property with the specified known key.</summary>
+            <value>The value.</value>
+            <param name="knownKey">The known key of the property (e.g. "System.Title"}.</param>
+            <returns>The value of the property.</returns>
+        </member>
+        <member name="P:Vanara.Windows.Shell.PropertyStore.Item(Vanara.PInvoke.Ole32.PROPERTYKEY)">
+            <summary>Gets or sets the value of the property with the specified PROPERTYKEY.</summary>
+            <value>The value.</value>
+            <param name="knownKey">The PROPERTYKEY of the property.</param>
+            <returns>The value of the property.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.GetPropertyKeyFromName(System.String)">
+            <summary>Gets the property key for a canonical property name.</summary>
+            <param name="name">A property name.</param>
+            <returns>The requested property key.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.Add(Vanara.PInvoke.Ole32.PROPERTYKEY,System.Object)">
+            <summary>Adds a property with the provided key and value to the property store.</summary>
+            <param name="key">The PROPERTYKEY for the new property.</param>
+            <param name="value">The value of the new property.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.Commit">
+            <summary>Commits all changes to the property store.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.ContainsKey(Vanara.PInvoke.Ole32.PROPERTYKEY)">
+            <summary>Determines whether the <see cref="T:System.Collections.Generic.IDictionary`2"/> contains an element with the specified key.</summary>
+            <param name="key">The key to locate in the <see cref="T:System.Collections.Generic.IDictionary`2"/>.</param>
+            <returns>true if the <see cref="T:System.Collections.Generic.IDictionary`2"/> contains an element with the key; otherwise, false.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.CopyTo(System.Collections.Generic.KeyValuePair{Vanara.PInvoke.Ole32.PROPERTYKEY,System.Object}[],System.Int32)">
+            <summary>
+            Copies the elements of the <see cref="T:System.Collections.Generic.ICollection`1"/> to an <see cref="T:System.Array"/>, starting at a particular
+            <see cref="T:System.Array"/> index.
+            </summary>
+            <param name="array">
+            The one-dimensional <see cref="T:System.Array"/> that is the destination of the elements copied from
+            <see cref="T:System.Collections.Generic.ICollection`1"/>. The <see cref="T:System.Array"/> must have zero-based indexing.
+            </param>
+            <param name="arrayIndex">The zero-based index in <paramref name="array"/> at which copying begins.</param>
+            <exception cref="T:System.ArgumentOutOfRangeException">arrayIndex - The number of items exceeds the length of the supplied array.</exception>
+            <exception cref="T:System.ArgumentNullException">array</exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.Dispose">
+            <summary>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.GetEnumerator">
+            <summary>Returns an enumerator that iterates through the collection.</summary>
+            <returns>A <see cref="T:System.Collections.Generic.IEnumerator`1"/> that can be used to iterate through the collection.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.GetProperty``1(Vanara.PInvoke.Ole32.PROPERTYKEY)">
+            <summary>Gets the property.</summary>
+            <typeparam name="TVal">The type of the value.</typeparam>
+            <param name="key">The key.</param>
+            <returns>The cast value of the property.</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException">key</exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.GetPropertyString(Vanara.PInvoke.Ole32.PROPERTYKEY,Vanara.PInvoke.PropSys.PROPDESC_FORMAT_FLAGS)">
+            <summary>Gets the string value of the property.</summary>
+            <param name="key">The key.</param>
+            <param name="flags">The formatting flags.</param>
+            <returns>The string value of the property.</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException">key</exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.GetPropVariant(Vanara.PInvoke.Ole32.PROPERTYKEY)">
+            <summary>Gets the PROPVARIANT value for a key.</summary>
+            <param name="key">The key.</param>
+            <returns>The PROPVARIANT value.</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException">key</exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.TryGetValue(Vanara.PInvoke.Ole32.PROPERTYKEY,System.Object@)">
+            <summary>Gets the value associated with the specified key.</summary>
+            <param name="key">The key whose value to get.</param>
+            <param name="value">
+            When this method returns, the value associated with the specified key, if the key is found; otherwise, the default value for the type of the
+            <paramref name="value"/> parameter. This parameter is passed uninitialized.
+            </param>
+            <returns>
+            true if the object that implements <see cref="T:System.Collections.Generic.IDictionary`2"/> contains an element with the specified key; otherwise, false.
+            </returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.TryGetValue``1(Vanara.PInvoke.Ole32.PROPERTYKEY,``0@)">
+            <summary>Gets the value associated with the specified key.</summary>
+            <typeparam name="TVal">The type of the returned value.</typeparam>
+            <param name="key">The key whose value to get.</param>
+            <param name="value">
+            When this method returns, the value associated with the specified key, if the key is found; otherwise, the default value for the type of the
+            <paramref name="value"/> parameter. This parameter is passed uninitialized.
+            </param>
+            <returns>
+            true if the object that implements <see cref="T:System.Collections.Generic.IDictionary`2"/> contains an element with the specified key; otherwise, false.
+            </returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.System#Collections#Generic#ICollection{System#Collections#Generic#KeyValuePair{Vanara#PInvoke#Ole32#PROPERTYKEY,System#Object}}#Add(System.Collections.Generic.KeyValuePair{Vanara.PInvoke.Ole32.PROPERTYKEY,System.Object})">
+            <summary>Adds an item to the <see cref="T:System.Collections.Generic.ICollection`1"/>.</summary>
+            <param name="item">The object to add to the <see cref="T:System.Collections.Generic.ICollection`1"/>.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.System#Collections#Generic#ICollection{System#Collections#Generic#KeyValuePair{Vanara#PInvoke#Ole32#PROPERTYKEY,System#Object}}#Clear">
+            <summary>Removes all items from the <see cref="T:System.Collections.Generic.ICollection`1"/>.</summary>
+            <exception cref="T:System.InvalidOperationException"></exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.System#Collections#Generic#ICollection{System#Collections#Generic#KeyValuePair{Vanara#PInvoke#Ole32#PROPERTYKEY,System#Object}}#Contains(System.Collections.Generic.KeyValuePair{Vanara.PInvoke.Ole32.PROPERTYKEY,System.Object})">
+            <summary>Determines whether the <see cref="T:System.Collections.Generic.ICollection`1"/> contains a specific value.</summary>
+            <param name="item">The object to locate in the <see cref="T:System.Collections.Generic.ICollection`1"/>.</param>
+            <returns>true if <paramref name="item"/> is found in the <see cref="T:System.Collections.Generic.ICollection`1"/>; otherwise, false.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.System#Collections#IEnumerable#GetEnumerator">
+            <summary>Returns an enumerator that iterates through a collection.</summary>
+            <returns>An <see cref="T:System.Collections.IEnumerator"/> object that can be used to iterate through the collection.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.System#Collections#Generic#IDictionary{Vanara#PInvoke#Ole32#PROPERTYKEY,System#Object}#Remove(Vanara.PInvoke.Ole32.PROPERTYKEY)">
+            <summary>Removes the element with the specified key from the <see cref="T:System.Collections.Generic.IDictionary`2"/>.</summary>
+            <param name="key">The key of the element to remove.</param>
+            <returns>
+            true if the element is successfully removed; otherwise, false. This method also returns false if <paramref name="key"/> was not found in the original <see cref="T:System.Collections.Generic.IDictionary`2"/>.
+            </returns>
+            <exception cref="T:System.InvalidOperationException"></exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.System#Collections#Generic#ICollection{System#Collections#Generic#KeyValuePair{Vanara#PInvoke#Ole32#PROPERTYKEY,System#Object}}#Remove(System.Collections.Generic.KeyValuePair{Vanara.PInvoke.Ole32.PROPERTYKEY,System.Object})">
+            <summary>Removes the first occurrence of a specific object from the <see cref="T:System.Collections.Generic.ICollection`1"/>.</summary>
+            <param name="item">The object to remove from the <see cref="T:System.Collections.Generic.ICollection`1"/>.</param>
+            <returns>
+            true if <paramref name="item"/> was successfully removed from the <see cref="T:System.Collections.Generic.ICollection`1"/>; otherwise, false. This
+            method also returns false if <paramref name="item"/> is not found in the original <see cref="T:System.Collections.Generic.ICollection`1"/>.
+            </returns>
+            <exception cref="T:System.InvalidOperationException"></exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.PropertyStore.OnPropertyChanged(System.String)">
+            <summary>Called when a property has changed.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ExecutableType">
+            <summary>Specifies the executable file type.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ExecutableType.Nonexecutable">
+            <summary>The file executable type is not able to be determined.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ExecutableType.DOS">
+            <summary>The file is an MS-DOS .exe, .com, or .bat file.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ExecutableType.Win32Console">
+            <summary>The file is a Microsoft Win32®-based console application.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ExecutableType.Windows">
+            <summary>The file is a Windows application.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellIconType">
+            <summary>The type of icon to be returned from <see cref="M:Vanara.Windows.Shell.ShellFileInfo.GetIcon(Vanara.Windows.Shell.ShellIconType)"/>.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellIconType.Small">
+            <summary>Retrieve the file's small icon.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellIconType.Large">
+            <summary>Retrieve the file's large icon.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellIconType.ShellDefinedSize">
+            <summary>Retrieve a Shell-sized icon.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellIconType.LinkOverlay">
+            <summary>Add the link overlay to the file's icon</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellIconType.Open">
+            <summary>Retrieve the file's open icon.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellIconType.Selected">
+            <summary>Blend the file's icon with the system highlight color.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellFileInfo">
+            <summary>Information and icons for any shell file.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFileInfo.#ctor(System.String)">
+            <summary>Initializes a new instance of the ShellFileInfo class, which acts as a wrapper for a file path within the Windows Shell.</summary>
+            <param name="fileName">The fully qualified name of the new file, or the relative file name.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFileInfo.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellFileInfo"/> class.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFileInfo.#ctor(Vanara.PInvoke.Shell32.PIDL)">
+            <summary>Initializes a new instance of the ShellFileInfo class, which acts as a wrapper for a file path within the Windows Shell.</summary>
+            <param name="pidl">The ID list.</param>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.DisplayName">
+            <summary>Gets the display name for the file.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.ExecutableType">
+            <summary>Gets the executable type of the file.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.Exists">
+            <summary>Gets a value indicating whether the file or directory exists.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.IconLocation">
+            <summary>Gets the icon location for this file.</summary>
+            <value>The <see cref="P:Vanara.Windows.Shell.ShellFileInfo.IconLocation"/>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.IconOverlayIndex">
+            <summary>Gets the index of the icon overlay.</summary>
+            <value>The index of the icon overlay, or -1 if no overlay is set.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.LargeIcon">
+            <summary>Gets the large icon for the file.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.Length">
+            <summary>Gets the size, in bytes, of the current link file.</summary>
+            <value>The length in bytes of the file.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.Name">
+            <summary>
+            For files, gets the name of the file. For directories, gets the name of the last directory in the hierarchy if a hierarchy exists. Otherwise, the
+            Name property gets the name of the directory.
+            </summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.ShellAttributes">
+            <summary>Gets the shell item attributes.</summary>
+            <value>The shell item attributes.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.SmallIcon">
+            <summary>Gets the small icon for the file.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.SystemIcon">
+            <summary>Gets the icon for this shell item from the system.</summary>
+            <value>The system icon on success; <c>null</c> on failure.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFileInfo.TypeName">
+            <summary>Gets the type name for the file.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFileInfo.Delete">
+            <summary>Permanently deletes the file.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFileInfo.GetIcon(Vanara.Windows.Shell.ShellIconType)">
+            <summary>Gets the icon defined by the set of flags provided.</summary>
+            <param name="iconType">Flags to specify type of the icon.</param>
+            <returns><see cref="T:System.Drawing.Icon"/> if successful; <c>null</c> otherwise.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFileInfo.ToString">
+            <summary>Returns a <see cref="T:System.String"/> that represents this instance.</summary>
+            <returns>A <see cref="T:System.String"/> that represents this instance.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFileInfo.SetName(System.String)">
+            <summary>Sets the name.</summary>
+            <param name="name">The name.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFileInfo.GetInfo">
+            <summary>Gets the information.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.FolderItemFilter">
+            <summary>A filter for the types of children to enumerate.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.FolderItemFilter.Folders">
+            <summary>Include items that are folders in the enumeration.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.FolderItemFilter.NonFolders">
+            <summary>Include items that are not folders in the enumeration.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.FolderItemFilter.IncludeHidden">
+            <summary>Include hidden items in the enumeration. This does not include hidden system items. (To include hidden system items, use IncludeSuperHidden.)</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.FolderItemFilter.Printers">
+            <summary>The calling application is looking for printer objects.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.FolderItemFilter.Shareable">
+            <summary>The calling application is looking for resources that can be shared.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.FolderItemFilter.Storage">
+            <summary>Include items with accessible storage and their ancestors, including hidden items.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.FolderItemFilter.FastItems">
+            <summary>Windows Vista and later. The calling application is looking for resources that can be enumerated quickly.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.FolderItemFilter.FlatList">
+            <summary>Windows Vista and later. Enumerate items as a simple list even if the folder itself is not structured in that way.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.FolderItemFilter.IncludeSuperHidden">
+            <summary>
+            Windows 7 and later. Include hidden system items in the enumeration. This value does not include hidden non-system items. (To include hidden
+            non-system items, use IncludeHidden.)
+            </summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellFolder">
+            <summary>A folder or container of <see cref="T:Vanara.Windows.Shell.ShellItem" /> instances.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.#ctor(System.String)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellItem"/> class.</summary>
+            <param name="path">The file system path of the item.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.#ctor(Vanara.PInvoke.Shell32.KNOWNFOLDERID)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellItem"/> class.</summary>
+            <param name="knownFolder">A known folder value.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.#ctor(Vanara.PInvoke.Shell32.PIDL)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellItem"/> class.</summary>
+            <param name="idList">The ID list.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.#ctor(Vanara.Windows.Shell.ShellItem)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellFolder"/> class.</summary>
+            <param name="shellItem">A ShellItem instance whose IsFolder property is <c>true</c>.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.#ctor(Vanara.PInvoke.Shell32.IShellItem)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellFolder"/> class.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellFolder"/> class.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFolder.Desktop">
+            <summary>Gets a reference to the primary Desktop.</summary>
+            <value>The desktop instance.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFolder.Item(System.String)">
+            <summary>Gets the <see cref="T:Vanara.Windows.Shell.ShellItem"/> with the specified child name.</summary>
+            <value>The <see cref="T:Vanara.Windows.Shell.ShellItem"/> instance matching <paramref name="childName"/>.</value>
+            <param name="childName">Name of the child item.</param>
+            <returns>The <see cref="T:Vanara.Windows.Shell.ShellItem"/> instance matching <paramref name="childName"/>, if it exists.</returns>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellFolder.Item(Vanara.PInvoke.Shell32.PIDL)">
+            <summary>Gets a child <see cref="T:Vanara.Windows.Shell.ShellItem"/> reference from a parent and child PIDL.</summary>
+            <param name="relativePidl">A valid relative PIDL.</param>
+            <returns>A child <see cref="T:Vanara.Windows.Shell.ShellItem"/> reference.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.Dispose">
+            <summary>
+            Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+            </summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.EnumerateChildren(Vanara.Windows.Shell.FolderItemFilter,System.Windows.Forms.IWin32Window)">
+            <summary>Enumerates all children of this item. If this item is not a folder/container, this method will return an empty enumeration.</summary>
+            <param name="filter">A filter for the types of children to enumerate.</param>
+            <returns>An enumerated list of children matching the filter.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.GetChildrenUIObjects``1(System.Windows.Forms.IWin32Window,Vanara.Windows.Shell.ShellItem[])">
+            <summary>Gets an object that can be used to carry out actions on the specified file objects or folders.</summary>
+            <typeparam name="TInterface">The interface to retrieve, typically IShellView.</typeparam>
+            <param name="parentWindow">The owner window that the client should specify if it displays a dialog box or message box..</param>
+            <param name="children">The file objects or subfolders relative to the parent folder for which to get the interface.</param>
+            <returns>The interface pointer requested.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.GetEnumerator">
+            <summary>Returns an enumerator that iterates through the collection.</summary>
+            <returns>A <see cref="T:System.Collections.Generic.IEnumerator`1"/> that can be used to iterate through the collection.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.GetViewObject``1(System.Windows.Forms.IWin32Window)">
+            <summary>Requests an object that can be used to obtain information from or interact with a folder object.</summary>
+            <typeparam name="TInterface">The interface to retrieve, typically IShellView.</typeparam>
+            <param name="parentWindow">The owner window.</param>
+            <returns>The interface pointer requested.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.IsChild(Vanara.Windows.Shell.ShellItem)">
+            <summary>Determines if the supplied <see cref="T:Vanara.Windows.Shell.ShellItem"/> is an immediate descendant of this folder.</summary>
+            <param name="item">The child item to test.</param>
+            <returns><c>true</c> if <paramref name="item"/> is an immediate descendant of this folder.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.RenameChild(Vanara.PInvoke.Shell32.PIDL,System.String,Vanara.Windows.Shell.ShellItemDisplayString,System.Windows.Forms.IWin32Window)">
+            <summary>Renames a child of this folder.</summary>
+            <param name="relativeChildPidl">The relative child IDL.</param>
+            <param name="newName">The new name.</param>
+            <param name="displayType">The display type.</param>
+            <param name="parentWindow">The parent window to use if any messages need to be shown the user.</param>
+            <returns>A reference to the newly named item.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.System#Collections#IEnumerable#GetEnumerator">
+            <summary>Returns an enumerator that iterates through a collection.</summary>
+            <returns>An <see cref="T:System.Collections.IEnumerator"/> object that can be used to iterate through the collection.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellFolder.EnumerateChildren">
+            <summary>Enumerates all the children of the current item. Not valid before Vista.</summary>
+            <returns>An enumeration of the child objects.</returns>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellItemAttribute">
+            <summary>Attributes that can be retrieved on an item (file or folder) or set of items using <see cref="P:Vanara.Windows.Shell.ShellItem.Attributes"/>.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.CanCopy">
+            <summary>The specified items can be copied.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.CanMove">
+            <summary>The specified items can be moved.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.CanLink">
+            <summary>
+            Shortcuts can be created for the specified items. If a namespace extension returns this attribute, a Create
+            Shortcut entry with a default handler is added to the shortcut menu that is displayed during drag-and-drop
+            operations. The extension can also implement its own handler for the link verb in place of the default. If
+            the extension does so, it is responsible for creating the shortcut. A Create Shortcut item is also added to
+            the Windows Explorer File menu and to normal shortcut menus. If the item is selected, your application's
+            IContextMenu::InvokeCommand method is invoked with the lpVerb member of the CMINVOKECOMMANDINFO structure set
+            to link. Your application is responsible for creating the link.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Storage">
+            <summary>
+            The specified items can be bound to an IStorage object throughIShellFolder::BindToObject. For more
+            information about namespace manipulation capabilities, see IStorage.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.CanRename">
+            <summary>
+            The specified items can be renamed. Note that this value is essentially a suggestion; not all namespace
+            clients allow items to be renamed. However, those that do must have this attribute set.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.CanDelete">
+            <summary>The specified items can be deleted.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.HasPropSheet">
+            <summary>The specified items have property sheets.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.DropTarget">
+            <summary>The specified items are drop targets.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.CapabilityMask">
+            <summary>
+            This flag is a mask for the capability attributes: CANCOPY, CANMOVE, CANLINK, CANRENAME, CANDELETE,
+            HASPROPSHEET, and DROPTARGET. Callers normally do not use this value.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.System">
+            <summary>Windows 7 and later. The specified items are system items.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Encrypted">
+            <summary>The specified items are encrypted and might require special presentation.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.IsSlow">
+            <summary>
+            Accessing the item (through IStream or other storage interfaces) is expected to be a slow operation.
+            Applications should avoid accessing items flagged with ISSLOW. Note: Opening a stream for an item is
+            generally a slow operation at all times. ISSLOW indicates that it is expected to be especially slow, for
+            example in the case of slow network connections or offline (FILE_ATTRIBUTE_OFFLINE) files. However, querying
+            ISSLOW is itself a slow operation. Applications should query ISSLOW only on a background thread. An alternate
+            method, such as retrieving the PKEY_FileAttributes property and testing for FILE_ATTRIBUTE_OFFLINE, could be
+            used in place of a method call that involves ISSLOW.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Ghosted">
+            <summary>The specified items are shown as dimmed and unavailable to the user.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Link">
+            <summary>The specified items are shortcuts.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Share">
+            <summary>The specified objects are shared.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.ReadOnly">
+            <summary>
+            The specified items are read-only. In the case of folders, this means that new items cannot be created in
+            those folders. This should not be confused with the behavior specified by the FILE_ATTRIBUTE_READONLY flag
+            retrieved by IColumnProvider::GetItemData in a SHCOLUMNDATAstructure. FILE_ATTRIBUTE_READONLY has no meaning
+            for Win32 file system folders.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Hidden">
+            <summary>
+            The item is hidden and should not be displayed unless the Show hidden files and folders option is enabled in
+            Folder Settings.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.DisplayAttrMask">
+            <summary>Do not use.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.NonEnumerated">
+            <summary>
+            The items are nonenumerated items and should be hidden. They are not returned through an enumerator such as
+            that created by theIShellFolder::EnumObjects method.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.NewContent">
+            <summary>The items contain new content, as defined by the particular application.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.CanMoniker">
+            <summary>Not supported.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.HasStorage">
+            <summary>Not supported.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Stream">
+            <summary>
+            Indicates that the item has a stream associated with it. That stream can be accessed through a call to
+            IShellFolder::BindToObject orIShellItem::BindToHandler with IID_IStream in the riid parameter.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.StorageAncestor">
+            <summary>
+            Children of this item are accessible through IStream or IStorage. Those children are flagged with STORAGE or STREAM.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Validate">
+            <summary>
+            When specified as input, VALIDATE instructs the folder to validate that the items contained in a folder or
+            Shell item array exist. If one or more of those items do not exist, IShellFolder::GetAttributesOf and
+            IShellItemArray::GetAttributes return a failure code. This flag is never returned as an [out] value. When
+            used with the file system folder, VALIDATE instructs the folder to discard cached properties retrieved by
+            clients of IShellFolder2::GetDetailsEx that might have accumulated for the specified items.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Removable">
+            <summary>The specified items are on removable media or are themselves removable devices.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Compressed">
+            <summary>The specified items are compressed.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Browsable">
+            <summary>The specified items can be hosted inside a web browser or Windows Explorer frame.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.FileSysAncestor">
+            <summary>
+            The specified folders are either file system folders or contain at least one descendant (child, grandchild,
+            or later) that is a file system (FILESYSTEM) folder.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.Folder">
+            <summary>
+            The specified items are folders. Some items can be flagged with both STREAM and FOLDER, such as a compressed
+            file with a .zip file name extension. Some applications might include this flag when testing for items that
+            are both files and containers.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.FileSystem">
+            <summary>
+            The specified folders or files are part of the file system (that is, they are files, directories, or root
+            directories). The parsed names of the items can be assumed to be valid Win32 file system paths. These paths
+            can be either UNC or drive-letter based.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.StorageCapMask">
+            <summary>
+            This flag is a mask for the storage capability attributes: STORAGE, LINK, READONLY, STREAM, STORAGEANCESTOR,
+            FILESYSANCESTOR, FOLDER, and FILESYSTEM. Callers normally do not use this value.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.HasSubfolder">
+            <summary>
+            The specified folders have subfolders. The HASSUBFOLDER attribute is only advisory and might be returned by
+            Shell folder implementations even if they do not contain subfolders. Note, however, that the converse—failing
+            to return HASSUBFOLDER—definitively states that the folder objects do not have subfolders. Returning
+            HASSUBFOLDER is recommended whenever a significant amount of time is required to determine whether any
+            subfolders exist. For example, the Shell always returns HASSUBFOLDER when a folder is located on a network drive.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.ContentsMask">
+            <summary>
+            This flag is a mask for content attributes, at present only HASSUBFOLDER. Callers normally do not use this value.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemAttribute.PKEYMask">
+            <summary>
+            Mask used by the PKEY_SFGAOFlags property to determine attributes that are considered to cause slow
+            calculations or lack context: ISSLOW, READONLY, HASSUBFOLDER, and VALIDATE. Callers normally do not use this value.
+            </summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellItemComparison">
+            <summary>Used to determine how to compare two Shell items. ShellItem.Compare uses this enumerated type.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemComparison.AllFields">
+            <summary>Exact comparison of two instances of a Shell item.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemComparison.Canonical">
+            <summary>Indicates that the comparison is based on a canonical name.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemComparison.Display">
+            <summary>Indicates that the comparison is based on the display in a folder view.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemComparison.SecondaryFileSystemPath">
+            <summary>Windows 7 and later. If the Shell items are not the same, test the file system paths.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellItemDisplayString">
+            <summary>Requests the form of an item's display name to retrieve through <see cref="M:Vanara.Windows.Shell.ShellItem.GetDisplayName(Vanara.Windows.Shell.ShellItemDisplayString)"/>.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemDisplayString.NormalDisplay">
+            <summary>
+            Returns the display name relative to the parent folder. In UI this name is generally ideal for display to the user.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemDisplayString.ParentRelativeParsing">
+            <summary>
+            Returns the parsing name relative to the parent folder. This name is not suitable for use in UI.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemDisplayString.DesktopAbsoluteParsing">
+            <summary>Returns the parsing name relative to the desktop. This name is not suitable for use in UI.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemDisplayString.ParentRelativeEditing">
+            <summary>
+            Returns the editing name relative to the parent folder. In UI this name is suitable for display to the user.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemDisplayString.DesktopAbsoluteEditing">
+            <summary>
+            Returns the editing name relative to the desktop. In UI this name is suitable for display to the user.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemDisplayString.FileSysPath">
+            <summary>
+            Returns the item's file system path, if it has one. Only items that report SFGAO_FILESYSTEM have a file
+            system path. When an item does not have a file system path, a call to IShellItem::GetDisplayName on that item
+            will fail. In UI this name is suitable for display to the user in some cases, but note that it might not be
+            specified for all items.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemDisplayString.Url">
+            <summary>
+            Returns the item's URL, if it has one. Some items do not have a URL, and in those cases a call to
+            IShellItem::GetDisplayName will fail. This name is suitable for display to the user in some cases, but note
+            that it might not be specified for all items.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemDisplayString.ParentRelativeForAddressBar">
+            <summary>
+            Returns the path relative to the parent folder in a friendly format as displayed in an address bar. This name
+            is suitable for display to the user.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemDisplayString.ParentRelative">
+            <summary>Returns the path relative to the parent folder.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemDisplayString.ParentRelativeForUI">
+            <summary>Introduced in Windows 8.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellItemGetImageOptions">
+            <summary>Options for retrieving images from a <see cref="T:Vanara.Windows.Shell.ShellItem"/>.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemGetImageOptions.ResizeToFit">
+            <summary>Shrink the bitmap as necessary to fit, preserving its aspect ratio.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemGetImageOptions.BiggerSizeOk">
+            <summary>
+            Passed by callers if they want to stretch the returned image themselves. For example, if the caller passes an icon size of 80x80, a 96x96
+            thumbnail could be returned. This action can be used as a performance optimization if the caller expects that they will need to stretch the image.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemGetImageOptions.MemoryOnly">
+            <summary>
+            Return the item only if it is already in memory. Do not access the disk even if the item is cached. Note that this only returns an already-cached
+            icon and can fall back to a per-class icon if an item has a per-instance icon that has not been cached. Retrieving a thumbnail, even if it is
+            cached, always requires the disk to be accessed, so GetImage should not be called from the UI thread without passing MemoryOnly.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemGetImageOptions.IconOnly">
+            <summary>Return only the icon, never the thumbnail.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemGetImageOptions.ThumbnailOnly">
+            <summary>
+            Return only the thumbnail, never the icon. Note that not all items have thumbnails, so ThumbnailOnly will cause the method to fail in these cases.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemGetImageOptions.InCacheOnly">
+            <summary>
+            Allows access to the disk, but only to retrieve a cached item. This returns a cached thumbnail if it is available. If no cached thumbnail is
+            available, it returns a cached per-instance icon but does not extract a thumbnail or icon.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemGetImageOptions.CropToSquare">
+            <summary>Introduced in Windows 8. If necessary, crop the bitmap to a square.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemGetImageOptions.WideThumbnails">
+            <summary>Introduced in Windows 8. Stretch and crop the bitmap to a 0.7 aspect ratio.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemGetImageOptions.IconBackground">
+            <summary>Introduced in Windows 8. If returning an icon, paint a background using the associated app's registered background color.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemGetImageOptions.ScaleUp">
+            <summary>Introduced in Windows 8. If necessary, stretch the bitmap so that the height and width fit the given size.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellItemToolTipOptions">
+            <summary>Flags that direct the handling of the item from which you're retrieving the info tip text.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemToolTipOptions.Default">
+            <summary>No special handling.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemToolTipOptions.Name">
+            <summary>Provide the name of the item in ppwszTip rather than the info tip text.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemToolTipOptions.LinkNotTarget">
+            <summary>If the item is a shortcut, retrieve the info tip text of the shortcut rather than its target.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemToolTipOptions.LinkTarget">
+            <summary>If the item is a shortcut, retrieve the info tip text of the shortcut's target.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemToolTipOptions.AllowDelay">
+            <summary>Search the entire namespace for the information. This value can result in a delayed response time.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemToolTipOptions.SingleLine">
+            <summary><c>Windows Vista and later.</c> Put the info tip on a single line.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellItem">
+            <summary>Encapsulates an item in the Windows Shell.</summary>
+            <seealso cref="T:System.IComparable`1"/>
+            <seealso cref="T:System.IDisposable"/>
+            <seealso cref="T:System.IEquatable`1"/>
+            <seealso cref="T:System.IEquatable`1"/>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.#ctor(System.String)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellItem"/> class.</summary>
+            <param name="path">The file system path of the item.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.#ctor(Vanara.PInvoke.Shell32.PIDL)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellItem"/> class.</summary>
+            <param name="idList">The ID list.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.#ctor(Vanara.PInvoke.Shell32.IShellItem)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellItem"/> class.</summary>
+            <param name="si">An existing IShellItem instance.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.#ctor(Vanara.PInvoke.Shell32.KNOWNFOLDERID)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellItem"/> class.</summary>
+            <param name="knownFolder">A known folder reference.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellItem"/> class.</summary>
+        </member>
+        <member name="E:Vanara.Windows.Shell.ShellItem.PropertyChanged">
+            <summary>Occurs when a property value changes.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.Attributes">
+            <summary>Gets the attributes for the Shell item.</summary>
+            <value>The attributes of the Shell item.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.FileInfo">
+            <summary>Gets the <see cref="T:Vanara.Windows.Shell.ShellFileInfo"/> corresponding to this instance.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.FileSystemPath">
+            <summary>Gets the file system path if this item is part of the file system.</summary>
+            <value>The file system path.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.IsFileSystem">
+            <summary>Gets a value indicating whether this instance is part of the file system.</summary>
+            <value><c>true</c> if this instance is part of the file system; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.IsFolder">
+            <summary>Gets a value indicating whether this instance is folder.</summary>
+            <value><c>true</c> if this instance is folder; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.IShellItem">
+            <summary>Gets the IShellItem instance of the current ShellItem.</summary>
+            <param name="i">A ShellItem instance.</param>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.IsLink">
+            <summary>Gets a value indicating whether this instance is link.</summary>
+            <value><c>true</c> if this instance is link; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.Name">
+            <summary>Gets the name relative to the parent for the item.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.Parent">
+            <summary>Gets the parent for the current item.</summary>
+            <value>The parent item. If this is the desktop, this property will return <c>null</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.ParsingName">
+            <summary>Gets a string that can be used to parse an absolute value from the Desktop.</summary>
+            <value>A parsable name for the item.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.PIDL">
+            <summary>Gets the item's ID list.</summary>
+            <value>The ID list for the item.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.Properties">
+            <summary>Gets the property store for the item.</summary>
+            <value>The dictionary of properties.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.PropertyDescriptions">
+            <summary>Gets a property description list object containing descriptions of all properties.</summary>
+            <returns>A complete <see cref="T:Vanara.Windows.Shell.PropertyDescriptionList"/> instance.</returns>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.ToolTipText">
+            <summary>Gets the normal tool tip text associated with this item.</summary>
+            <value>The tool tip text.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItem.BindContext">
+            <summary>Gets the system bind context.</summary>
+            <value>The bind context.</value>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.op_Inequality(Vanara.Windows.Shell.ShellItem,Vanara.Windows.Shell.ShellItem)">
+            <summary>Implements the operator !=.</summary>
+            <param name="left">The left operand.</param>
+            <param name="right">The right operand.</param>
+            <returns>The result of the operator.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.op_Equality(Vanara.Windows.Shell.ShellItem,Vanara.Windows.Shell.ShellItem)">
+            <summary>Implements the operator ==.</summary>
+            <param name="left">The left operand.</param>
+            <param name="right">The right operand.</param>
+            <returns>The result of the operator.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.CompareTo(Vanara.Windows.Shell.ShellItem,Vanara.Windows.Shell.ShellItemComparison)">
+            <summary>
+            Compares the current instance with another object of the same type and returns an integer that indicates whether the current instance precedes,
+            follows, or occurs in the same position in the sort order as the other object.
+            </summary>
+            <param name="other">An object to compare with this instance.</param>
+            <param name="hint">Optional hint value that determines how to perform the comparison. The default compares all fields.</param>
+            <returns>
+            A value that indicates the relative order of the objects being compared. If the two items are the same this parameter equals zero; if they are
+            different the parameter is nonzero.
+            </returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.Dispose">
+            <summary>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.Equals(System.Object)">
+            <summary>Determines whether the specified <see cref="T:System.Object"/>, is equal to this instance.</summary>
+            <param name="obj">The <see cref="T:System.Object"/> to compare with this instance.</param>
+            <returns><c>true</c> if the specified <see cref="T:System.Object"/> is equal to this instance; otherwise, <c>false</c>.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.Equals(Vanara.PInvoke.Shell32.IShellItem)">
+            <summary>Indicates whether the current object is equal to another object of the same type.</summary>
+            <param name="other">An object to compare with this object.</param>
+            <returns>true if the current object is equal to the <paramref name="other"/> parameter; otherwise, false.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.Equals(Vanara.Windows.Shell.ShellItem)">
+            <summary>Indicates whether the current object is equal to another object of the same type.</summary>
+            <param name="other">An object to compare with this object.</param>
+            <returns>true if the current object is equal to the <paramref name="other"/> parameter; otherwise, false.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.GetDisplayName(Vanara.Windows.Shell.ShellItemDisplayString)">
+            <summary>Gets a formatted display name for this item.</summary>
+            <param name="option">The formatting options.</param>
+            <returns>A string with the formatted display name if successful; otherwise <c>null</c>.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.GetHandler``1(Vanara.PInvoke.Shell32.BHID)">
+            <summary>Gets a handler interface.</summary>
+            <typeparam name="TInterface">The interface of the handler to return.</typeparam>
+            <param name="handler">The bind handler to retrieve.</param>
+            <returns>The requested interface.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.GetHashCode">
+            <summary>Returns a hash code for this instance.</summary>
+            <returns>A hash code for this instance, suitable for use in hashing algorithms and data structures like a hash table.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.GetImage(System.Drawing.Size,Vanara.Windows.Shell.ShellItemGetImageOptions)">
+            <summary>
+            Gets an image that represents this item. The default behavior is to load a thumbnail. If there is no thumbnail for the current item, it retrieves the
+            icon of the item. The thumbnail or icon is extracted if it is not currently cached.
+            </summary>
+            <param name="size">A structure that specifies the size of the image to be received.</param>
+            <param name="flags">One or more of the option flags.</param>
+            <returns>The resulting image.</returns>
+            <exception cref="T:System.PlatformNotSupportedException"></exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.GetPropertyDescriptionList(Vanara.PInvoke.Ole32.PROPERTYKEY)">
+            <summary>Gets a property description list object given a reference to a property key.</summary>
+            <param name="keyType">A reference to a PROPERTYKEY structure. The values in <see cref="T:Vanara.PInvoke.Ole32.PROPERTYKEY.System.PropList"/> are all valid. <see cref="P:Vanara.PInvoke.Ole32.PROPERTYKEY.System.PropList.FullDetails"/> will return all properties.</param>
+            <returns>A <see cref="T:Vanara.Windows.Shell.PropertyDescriptionList"/> instance for the supplied key.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.GetToolTip(Vanara.Windows.Shell.ShellItemToolTipOptions)">
+            <summary>Gets the formatted tool tip text associated with this item.</summary>
+            <param name="options">The option flags.</param>
+            <returns>The tool tip text formatted as per <paramref name="options"/>.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.ToString">
+            <summary>Returns a <see cref="T:System.String"/> that represents this instance.</summary>
+            <returns>A <see cref="T:System.String"/> that represents this instance.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.Update">
+            <summary>Ensures that all cached information for this item is updated.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.System#IComparable{Vanara#Windows#Shell#ShellItem}#CompareTo(Vanara.Windows.Shell.ShellItem)">
+            <summary>
+            Compares the current instance with another object of the same type and returns an integer that indicates whether the current instance precedes, follows, or occurs in the same position in the sort order as the other object.
+            </summary>
+            <param name="other">An object to compare with this instance.</param>
+            <returns>A value that indicates the relative order of the objects being compared. If the two items are the same this parameter equals zero; if they are different the parameter is nonzero.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.GetBHIDForInterface``1">
+            <summary>Gets the BHID for the supplied <typeparamref name="TInterface"/>.</summary>
+            <typeparam name="TInterface">The type of the interface to lookup.</typeparam>
+            <returns>The related BHID if found, 0 if not.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.Open(Vanara.PInvoke.Shell32.IShellItem)">
+            <summary>Creates the most specialized derivative of ShellItem from an IShellItem object.</summary>
+            <param name="iItem">The IShellItem object.</param>
+            <returns>A ShellItem derivative for the supplied IShellItem.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.ThrowIfNoShellItem2">
+            <summary>Throws an exception if no IShellItem2 instance can be retrieved.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.EnumerateChildren">
+            <summary>Enumerates all the children of the current item. Not valid before Vista.</summary>
+            <returns>An enumeration of the child objects.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.GetDisplayName(Vanara.PInvoke.Shell32.SIGDN)">
+            <summary>Gets the display name.</summary>
+            <param name="dn">The display name option.</param>
+            <returns>The display name.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.Init(Vanara.PInvoke.Shell32.IShellItem)">
+            <summary>Initializes this instance with the specified IShellItem.</summary>
+            <param name="si">The IShellItem object.</param>
+            <exception cref="T:System.ArgumentNullException">si</exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItem.GetThumbnail(System.Int32)">
+            <summary>Gets the thumbnail image for the item using the specified characteristics.</summary>
+            <param name="width">The width, in pixels, of the Bitmap.</param>
+            <returns>The resulting Bitmap, on success, or <c>null</c> on failure.</returns>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellItemArray">
+            <summary>A folder or container of <see cref="T:Vanara.Windows.Shell.ShellItem"/> instances.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemArray.#ctor(Vanara.PInvoke.Shell32.IShellItemArray)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellItem"/> class.</summary>
+            <param name="path">The file system path of the item.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemArray.#ctor">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellFolder"/> class.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItemArray.Count">
+            <summary>Gets the number of elements contained in the <see cref="T:System.Collections.Generic.ICollection`1"/>.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItemArray.Item(System.Int32)">
+            <summary>Gets the <see cref="T:Vanara.Windows.Shell.ShellItem"/> at the specified index.</summary>
+            <value>The <see cref="T:Vanara.Windows.Shell.ShellItem"/>.</value>
+            <param name="index">The index.</param>
+            <returns>A <see cref="T:Vanara.Windows.Shell.ShellItem"/> instance.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemArray.Contains(Vanara.Windows.Shell.ShellItem)">
+            <summary>Determines whether the <see cref="T:System.Collections.Generic.ICollection`1"/> contains a specific value.</summary>
+            <param name="item">The object to locate in the <see cref="T:System.Collections.Generic.ICollection`1"/>.</param>
+            <returns>true if <paramref name="item"/> is found in the <see cref="T:System.Collections.Generic.ICollection`1"/>; otherwise, false.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemArray.CopyTo(Vanara.Windows.Shell.ShellItem[],System.Int32)">
+            <summary>
+            Copies the elements of the <see cref="T:System.Collections.Generic.ICollection`1"/> to an <see cref="T:System.Array"/>, starting at a particular <see cref="T:System.Array"/> index.
+            </summary>
+            <param name="array">
+            The one-dimensional <see cref="T:System.Array"/> that is the destination of the elements copied from <see cref="T:System.Collections.Generic.ICollection`1"/>. The
+            <see cref="T:System.Array"/> must have zero-based indexing.
+            </param>
+            <param name="arrayIndex">The zero-based index in <paramref name="array"/> at which copying begins.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemArray.Dispose">
+            <summary>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemArray.GetEnumerator">
+            <summary>Returns an enumerator that iterates through the collection.</summary>
+            <returns>A <see cref="T:System.Collections.Generic.IEnumerator`1"/> that can be used to iterate through the collection.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemArray.System#Collections#IEnumerable#GetEnumerator">
+            <summary>Returns an enumerator that iterates through a collection.</summary>
+            <returns>An <see cref="T:System.Collections.IEnumerator"/> object that can be used to iterate through the collection.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemArray.GetItems">
+            <summary>Gets the items.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellItemPropertyStore">
+            <summary>A property store for a <see cref="T:Vanara.Windows.Shell.ShellItem"/>.</summary>
+            <seealso cref="T:Vanara.Windows.Shell.PropertyStore"/>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemPropertyStore.shellItem">
+            <summary>The shell item</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.ShellItemPropertyStore.flags">
+            <summary>The flags.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemPropertyStore.#ctor(Vanara.Windows.Shell.ShellItem,System.ComponentModel.PropertyChangedEventHandler)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellItemPropertyStore"/> class.</summary>
+            <param name="item">The ShellItem instance.</param>
+            <param name="propChangedHandler">The optional property changed handler.</param>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItemPropertyStore.Descriptions">
+            <summary>Gets a property description list object containing descriptions of all properties.</summary>
+            <returns>A complete <see cref="T:Vanara.Windows.Shell.PropertyDescriptionList"/> instance.</returns>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItemPropertyStore.IncludeSlow">
+            <summary>Gets or sets a value indicating whether to include slow properties.</summary>
+            <value><c>true</c> if including slow properties; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItemPropertyStore.IsReadOnly">
+            <summary>Gets a value indicating whether the <see cref="!:ICollection&lt;T&gt;" /> is read-only.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItemPropertyStore.NoInheritedProperties">
+            <summary>Gets or sets a value indicating whether to include only properties directly from the property handler.</summary>
+            <value><c>true</c> if no inherited properties; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItemPropertyStore.ReadOnly">
+            <summary>Gets or sets a value indicating whether properties can be read and written.</summary>
+            <value><c>true</c> if properties are read/write; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellItemPropertyStore.Temporary">
+            <summary>
+            Gets or sets a value indicating whether this <see cref="T:Vanara.Windows.Shell.ShellItemPropertyStore"/> provides a writable store, with no initial properties, that exists
+            for the lifetime of the Shell item instance; basically, a property bag attached to the item instance..
+            </summary>
+            <value><c>true</c> if temporary; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemPropertyStore.GetCLSID(Vanara.PInvoke.Ole32.PROPERTYKEY)">
+            <summary>Gets the CLSID of a supplied property key.</summary>
+            <param name="propertyKey">The property key.</param>
+            <returns>The CLSID related to the property key.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellItemPropertyStore.Refresh">
+            <summary>Refreshes this instance. This call is intended for internal use only and should not need to be called.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.LibraryFolderFilter">
+            <summary>Defines options for filtering folder items.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LibraryFolderFilter.FileSystemOnly">
+            <summary>Return only file system items.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LibraryFolderFilter.StorageObjects">
+            <summary>Return items that can be bound to an IStorage object.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LibraryFolderFilter.AllItems">
+            <summary>Return all items.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.LibraryViewTemplate">
+            <summary>Defines the type of view assigned to a library folder.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LibraryViewTemplate.General">
+            <summary>Introduced in Windows 8.1. The folder does not fall under one of the other categories.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LibraryViewTemplate.Documents">
+            <summary>Introduced in Windows 8.1. The folder contains document files. These can be of mixed format—.doc, .txt, and others.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LibraryViewTemplate.Pictures">
+            <summary>Introduced in Windows 8.1. The folder contains image files, such as .jpg, .tif, or .png files.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LibraryViewTemplate.Music">
+            <summary>Introduced in Windows 8.1. The folder contains audio files, such as .mp3 and .wma files.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LibraryViewTemplate.Videos">
+            <summary>Introduced in Windows 8.1. The folder contains video files. These can be of mixed format—.wmv, .mov, and others.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LibraryViewTemplate.Custom">
+            <summary>A custom template defined in the registry. Use <see cref="P:Vanara.Windows.Shell.ShellLibrary.ViewTemplateId"/> for the identifier.</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellLibrary">
+            <summary>Shell library encapsulation.</summary>
+            <seealso cref="T:System.IDisposable"/>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.#ctor(Vanara.PInvoke.Shell32.KNOWNFOLDERID,System.Boolean)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellLibrary"/> class.</summary>
+            <param name="knownFolderId">The known folder identifier.</param>
+            <param name="readOnly">if set to <c>true</c> [read only].</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.#ctor(System.String,Vanara.PInvoke.Shell32.KNOWNFOLDERID,System.Boolean)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellLibrary"/> class.</summary>
+            <param name="libraryName">Name of the library.</param>
+            <param name="kf">The kf.</param>
+            <param name="overwrite">if set to <c>true</c> [overwrite].</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.#ctor(System.String,Vanara.Windows.Shell.ShellFolder,System.Boolean)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellLibrary"/> class.</summary>
+            <param name="libraryName">Name of the library.</param>
+            <param name="parent">The parent.</param>
+            <param name="overwrite">if set to <c>true</c> [overwrite].</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.#ctor(Vanara.PInvoke.Shell32.IShellItem,System.Boolean)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellLibrary"/> class.</summary>
+            <param name="iItem">The i item.</param>
+            <param name="readOnly">if set to <c>true</c> [read only].</param>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLibrary.DefaultSaveFolder">
+            <summary>Gets or sets the default target folder the library uses for save operations.</summary>
+            <value>The default save folder.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLibrary.Folders">
+            <summary>Gets the set of child folders that are contained in the library.</summary>
+            <value>A <see cref="T:Vanara.Windows.Shell.ShellItemArray"/> containing the child folders.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLibrary.IconLocation">
+            <summary>Gets or sets a string that describes the location of the default icon. The string must be formatted as <c>ModuleFileName,ResourceIndex or ModuleFileName,-ResourceID</c>.</summary>
+            <value>The default icon location.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLibrary.Name">
+            <summary>Gets the name relative to the parent for the item.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLibrary.PinnedToNavigationPane">
+            <summary>Gets or sets a value indicating whether to pin the library to the navigation pane.</summary>
+            <value><c>true</c> if pinned to the navigation pane; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLibrary.ViewTemplate">
+            <summary>Gets or sets the library's View Template.</summary>
+            <value>The View Template.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLibrary.ViewTemplateId">
+            <summary>Gets or sets the library's View Template identifier.</summary>
+            <value>The View Template identifier.</value>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.Commit">
+            <summary>Commits library updates.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.Dispose">
+            <summary>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.GetFilteredFolders(Vanara.Windows.Shell.LibraryFolderFilter)">
+            <summary>Gets the set of child folders that are contained in the library.</summary>
+            <param name="filter">A value that determines the folders to get.</param>
+            <returns>A <see cref="T:Vanara.Windows.Shell.ShellItemArray"/> containing the child folders.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.ResolveFolder(Vanara.Windows.Shell.ShellItem,System.TimeSpan)">
+            <summary>Resolves the target location of a library folder, even if the folder has been moved or renamed.</summary>
+            <param name="item">A ShellItem object that represents the library folder to locate.</param>
+            <param name="timeout">The maximum time the method will attempt to locate the folder before returning. If the folder could not be located before the specified time elapses, an error is returned.</param>
+            <returns>The resulting target location.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.ShowLibraryManagementDialog(System.Windows.Forms.IWin32Window,System.String,System.String,System.Boolean)">
+            <summary>Shows the library management dialog box, which enables users to manage the library folders and default save location.</summary>
+            <param name="parentWindow">The handle for the window that owns the library management dialog box. The value of this parameter can be NULL.</param>
+            <param name="title">The title for the library management dialog. To display the generic title string, set the value of this parameter to NULL.</param>
+            <param name="instruction">The help string to display below the title string in the library management dialog box. To display the generic help string, set the value of this parameter to NULL.</param>
+            <param name="allowUnindexableLocations">if set to <c>true</c> do not display a warning dialog to the user in collisions that concern network locations that cannot be indexed.</param>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellLibrary.ShellLibraryFolders">
+            <summary>Folders of a <see cref="T:Vanara.Windows.Shell.ShellLibrary"/>.</summary>
+            <seealso cref="T:Vanara.Windows.Shell.ShellItemArray"/>
+            <seealso cref="T:System.Collections.Generic.ICollection`1"/>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.ShellLibraryFolders.#ctor(Vanara.PInvoke.Shell32.IShellLibrary,Vanara.PInvoke.Shell32.IShellItemArray)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellLibrary.ShellLibraryFolders"/> class.</summary>
+            <param name="lib">The library.</param>
+            <param name="shellItemArray">The shell item array.</param>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLibrary.ShellLibraryFolders.System#Collections#Generic#ICollection{Vanara#Windows#Shell#ShellItem}#IsReadOnly">
+            <summary>Gets a value indicating whether the <see cref="T:System.Collections.Generic.ICollection`1"/> is read-only.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.ShellLibraryFolders.Add(Vanara.Windows.Shell.ShellItem)">
+            <summary>Adds the specified location.</summary>
+            <param name="location">The location.</param>
+            <exception cref="T:System.ArgumentNullException">location</exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.ShellLibraryFolders.Dispose">
+            <summary>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.ShellLibraryFolders.Remove(Vanara.Windows.Shell.ShellItem)">
+            <summary>Removes the specified location.</summary>
+            <param name="location">The location.</param>
+            <returns><c>true</c> on success.</returns>
+            <exception cref="T:System.ArgumentNullException">location</exception>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLibrary.ShellLibraryFolders.System#Collections#Generic#ICollection{Vanara#Windows#Shell#ShellItem}#Clear">
+            <summary>Removes all items from the <see cref="T:System.Collections.Generic.ICollection`1"/>.</summary>
+            <exception cref="T:System.NotImplementedException"></exception>
+        </member>
+        <member name="T:Vanara.Windows.Shell.LinkResolution">
+            <summary>Flags determining how the links with missing targets are resolved.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.None">
+            <summary>No flags set.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.NoUI">
+            <summary>
+            Do not display a dialog box if the link cannot be resolved. When NoUI is set, a time-out value that specifies
+            the maximum amount of time to be spent resolving the link can be specified in milliseconds. The function
+            returns if the link cannot be resolved within the time-out duration. If the timeout is not set, the time-out
+            duration will be set to the default value of 3,000 milliseconds (3 seconds).
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.AnyMatch">
+            <summary>Allow any match during resolution. Has no effect on ME/2000 or above, use the other flags instead.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.Update">
+            <summary>
+            If the link object has changed, update its path and list of identifiers. If UPDATE is set, you do not need to
+            call IPersistFile::IsDirty to determine whether or not the link object has changed.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.NoUpdate">
+            <summary>Do not update the link information.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.NoSearch">
+            <summary>Do not execute the search heuristics.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.NoTrack">
+            <summary>Do not use distributed link tracking.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.NoLinkInfo">
+            <summary>
+            Disable distributed link tracking. By default, distributed link tracking tracks removable media across
+            multiple devices based on the volume name. It also uses the UNC path to track remote file systems whose drive
+            letter has changed. Setting NoLinkInfo disables both types of tracking.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.InvokeMSI">
+            <summary>Call the Microsoft Windows Installer.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.NoUIWithMsgPump">
+            <summary>Windows XP and later. Assume same as NoUI but intended for applications without a hWnd.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.OfferDeleteWithoutFile">
+            <summary>
+            Windows 7 and later. Offer the option to delete the shortcut when this method is unable to resolve it, even
+            if the shortcut is not a shortcut to a file.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.KnownFolder">
+            <summary>
+            Windows 7 and later. Report as dirty if the target is a known folder and the known folder was redirected.
+            This only works if the original target path was a file system path or ID list and not an aliased known folder
+            ID list.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.MachineInLocalTarget">
+            <summary>
+            Windows 7 and later. Resolve the computer name in UNC targets that point to a local computer. This value is
+            used with SLDFKEEPLOCALIDLISTFORUNCTARGET.
+            </summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.UpdateMachineAndSid">
+            <summary>Windows 7 and later. Update the computer GUID and user SID if necessary.</summary>
+        </member>
+        <member name="F:Vanara.Windows.Shell.LinkResolution.NoObjectID">
+            <summary>?? Assuming this does not update the Object ID</summary>
+        </member>
+        <member name="T:Vanara.Windows.Shell.ShellLink">
+            <summary>Represents a Shell Shortcut (.lnk) file.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.#ctor(System.String,Vanara.Windows.Shell.LinkResolution,System.Windows.Forms.IWin32Window,System.TimeSpan)">
+            <summary>Initializes a new instance of the <see cref="T:Vanara.Windows.Shell.ShellLink"/> class, which acts as a wrapper for a .lnk file.</summary>
+            <param name="linkFile">The shortcut file (.lnk) to load.</param>
+            <param name="window">
+            The window that the Shell will use as the parent for a dialog box. The Shell displays the dialog box if it needs to prompt the user for more
+            information while resolving a Shell link.
+            </param>
+            <param name="resolveFlags">The resolve flags.</param>
+            <param name="timeOut">The time out.</param>
+            <exception cref="T:System.ArgumentNullException">linkFile</exception>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.Arguments">
+            <summary>Gets/sets any command line arguments associated with the link</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.Description">
+            <summary>Gets/sets the description of the link</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.FullPath">
+            <summary>Gets the full path of the link file.</summary>
+            <value>The full path of the link file.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.HotKey">
+            <summary>Gets/sets the HotKey to start the shortcut (if any).</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.IconLocation">
+            <summary>Gets the index of this icon within the icon path's resources.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.IDList">
+            <summary>Get or sets the list of item identifiers for a Shell link.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.RelativeTargetPath">
+            <summary>Gets/sets the relative path to the link's target</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.RunAsAdministrator">
+            <summary>Gets or sets a value indicating whether the target is run with Administrator rights.</summary>
+            <value><c>true</c> if run as Administrator; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.ShortTargetPath">
+            <summary>Gets/sets the short (8.3 format) path to the link's target</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.ShowState">
+            <summary>Gets or sets the show command for a Shell link object.</summary>
+            <value>The show command for a Shell link object.</value>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.Target">
+            <summary>Gets or sets the target with a <see cref="T:Vanara.Windows.Shell.ShellItem"/> instance.</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.TargetPath">
+            <summary>Gets/sets the fully qualified path to the link's target</summary>
+        </member>
+        <member name="P:Vanara.Windows.Shell.ShellLink.WorkingDirectory">
+            <summary>Gets/sets the Working Directory for the Link</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.Create(System.String,System.String,System.String,System.String,System.String)">
+            <summary>Creates or overwrites a new link file.</summary>
+            <param name="linkFilename">The link filename.</param>
+            <param name="targetFilename">The full path to the target file.</param>
+            <param name="description">The description of the link.</param>
+            <param name="workingDirectory">The working directory for the execution of the target.</param>
+            <param name="arguments">The arguments for the target's execution.</param>
+            <returns>An instance of a <see cref="T:Vanara.Windows.Shell.ShellLink"/> representing the values supplied.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.Create(System.String,Vanara.Windows.Shell.ShellItem,System.String,System.String,System.String)">
+            <summary>Creates or overwrites a new link file.</summary>
+            <param name="linkFilename">The link filename.</param>
+            <param name="target">The ShellItem for the target.</param>
+            <param name="description">The description of the link.</param>
+            <param name="workingDirectory">The working directory for the execution of the target.</param>
+            <param name="arguments">The arguments for the target's execution.</param>
+            <returns>An instance of a <see cref="T:Vanara.Windows.Shell.ShellLink"/> representing the values supplied.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.CopyTo(System.String,System.Boolean)">
+            <summary>
+            Copies an existing file to a new file, allowing the overwriting of an existing file.
+            </summary>
+            <param name="destShellLink">The name of the new file to copy to.</param>
+            <param name="overwrite"><c>true</c> to allow an existing file to be overwritten; otherwise <c>false</c>.</param>
+            <returns>A new file, or an overwrite of an existing file if overwrite is true. If the file exists and overwrite is false, an IOException is thrown.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.Dispose">
+            <summary>Dispose the object, releasing the COM ShellLink object</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.Equals(System.Object)">
+            <summary>Determines whether the specified <see cref="T:System.Object"/>, is equal to this instance.</summary>
+            <param name="obj">The <see cref="T:System.Object"/> to compare with this instance.</param>
+            <returns>
+            <c>true</c> if the specified <see cref="T:System.Object"/> is equal to this instance; otherwise, <c>false</c>.
+            </returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.GetAccessControl(System.Security.AccessControl.AccessControlSections)">
+            <summary>
+            Gets a FileSecurity object that encapsulates the specified type of access control list (ACL) entries for the file described by the current FileInfo object.
+            </summary>
+            <param name="includeSections">One of the AccessControlSections values that specifies which group of access control entries to retrieve.</param>
+            <returns>A FileSecurity object that encapsulates the access control rules for the current file.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.GetHashCode">
+            <summary>Returns a hash code for this instance.</summary>
+            <returns>
+            A hash code for this instance, suitable for use in hashing algorithms and data structures like a hash table.
+            </returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.GetIcon(System.Boolean)">
+            <summary>Gets the icon for this link file.</summary>
+            <param name="large">if set to <c>true</c> retrieve the large icon; other retrieve the small icon.</param>
+            <returns>The icon.</returns>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.SetAccessControl(System.Security.AccessControl.FileSecurity)">
+            <summary>
+            Applies access control list (ACL) entries described by a FileSecurity object to the file described by the current FileInfo object.
+            </summary>
+            <param name="fileSecurity">A FileSecurity object that describes an access control list (ACL) entry to apply to the current file.</param>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.Save">
+            <summary>Saves the shortcut to ShortCutFile.</summary>
+        </member>
+        <member name="M:Vanara.Windows.Shell.ShellLink.SaveAs(System.String)">
+            <summary>Saves the shortcut to the specified file</summary>
+            <param name="linkFile">The shortcut file (.lnk)</param>
+        </member>
+    </members>
+</doc>

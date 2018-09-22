@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.12.30.2" projectFile="C:\Users\dahall\Documents\GitHubRepos\Vanara\HelpBuilder\HelpBuilder.shfbproj" started="2/7/2018 11:35:33 AM">
+<buildStep step="Initializing">
+Finding tools...
+The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
+Locating components in the following folder(s):
+    C:\Users\dahall\Documents\GitHubRepos\Vanara\HelpBuilder
+    C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins\
+    C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\
+Using framework reflection data for &#39;.NET Framework 4.5&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
+Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
+-------------------------------
+Clearing any prior web/markdown output...
+    Did not delete folder &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\.git&#39; as it contains read-only or hidden folders/files
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\Core\bin\Release\net45\Vanara.Core.dll
+    Found assembly &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\Core\bin\Release\net45\Vanara.Core.dll&#39;
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\Core\bin\Release\net45\Vanara.Core.xml
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\Security\bin\Release\net45\Vanara.Security.dll
+    Found assembly &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\Security\bin\Release\net45\Vanara.Security.dll&#39;
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\Security\bin\Release\net45\Vanara.Security.xml
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\System\bin\Release\net45\Vanara.SystemServices.dll
+    Found assembly &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\System\bin\Release\net45\Vanara.SystemServices.dll&#39;
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\System\bin\Release\net45\Vanara.SystemServices.xml
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\WIndows.Forms\bin\Release\net45\Vanara.Windows.Forms.dll
+    Found assembly &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\WIndows.Forms\bin\Release\net45\Vanara.Windows.Forms.dll&#39;
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\WIndows.Forms\bin\Release\net45\Vanara.Windows.Forms.xml
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\Windows.Shell\bin\Release\net45\Vanara.Windows.Shell.dll
+    Found assembly &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\Windows.Shell\bin\Release\net45\Vanara.Windows.Shell.dll&#39;
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\Windows.Shell\bin\Release\net45\Vanara.Windows.Shell.xml
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\PInvoke\Shared\bin\Release\net45\Vanara.PInvoke.Shared.dll
+    Found assembly &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\PInvoke\Shared\bin\Release\net45\Vanara.PInvoke.Shared.dll&#39;
+Source: C:\Users\dahall\Documents\GitHubRepos\Vanara\PInvoke\Shared\bin\Release\net45\Vanara.PInvoke.Shared.xml
+
+Copying XML comments files
+    C:\Users\dahall\Documents\GitHubRepos\Vanara\Core\bin\Release\net45\Vanara.Core.xml -&gt; C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\Vanara.Core.xml
+    C:\Users\dahall\Documents\GitHubRepos\Vanara\Security\bin\Release\net45\Vanara.Security.xml -&gt; C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\Vanara.Security.xml
+    C:\Users\dahall\Documents\GitHubRepos\Vanara\System\bin\Release\net45\Vanara.SystemServices.xml -&gt; C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\Vanara.SystemServices.xml
+    C:\Users\dahall\Documents\GitHubRepos\Vanara\WIndows.Forms\bin\Release\net45\Vanara.Windows.Forms.xml -&gt; C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\Vanara.Windows.Forms.xml
+    C:\Users\dahall\Documents\GitHubRepos\Vanara\Windows.Shell\bin\Release\net45\Vanara.Windows.Shell.xml -&gt; C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\Vanara.Windows.Shell.xml
+    C:\Users\dahall\Documents\GitHubRepos\Vanara\PInvoke\Shared\bin\Release\net45\Vanara.PInvoke.Shared.xml -&gt; C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\Vanara.PInvoke.Shared.xml
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (en-US, English (United States))...
+    Last step completed in 00:00:00.0561
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00.3425
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise\MSBuild\15.0\Bin\MSBuild.exe - GenerateRefInfo.proj]
+Build started 2/7/2018 11:35:46 AM.
+Project &quot;C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
+PrepareForBuild:
+  Creating directory &quot;obj\Debug\&quot;.
+GenerateRefInfo:
+  MRefBuilder (v2017.12.30.2)
+  Copyright c 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2016, Eric Woodruff, All Rights Reserved.
+MRefBuilder : warning : The program database (PDB) file associated with &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\Core\bin\Release\net45\Vanara.Core.dll&#39; is out of date.  Source context information is unavailable. [C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\GenerateRefInfo.proj]
+MRefBuilder : warning : The program database (PDB) file associated with &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\PInvoke\Shared\bin\Release\net45\Vanara.PInvoke.Shared.dll&#39; is out of date.  Source context information is unavailable. [C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\GenerateRefInfo.proj]
+MRefBuilder : warning : The program database (PDB) file associated with &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\Security\bin\Release\net45\Vanara.Security.dll&#39; is out of date.  Source context information is unavailable. [C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\GenerateRefInfo.proj]
+MRefBuilder : warning : The program database (PDB) file associated with &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\System\bin\Release\net45\Vanara.SystemServices.dll&#39; is out of date.  Source context information is unavailable. [C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\GenerateRefInfo.proj]
+MRefBuilder : warning : The program database (PDB) file associated with &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\WIndows.Forms\bin\Release\net45\Vanara.Windows.Forms.dll&#39; is out of date.  Source context information is unavailable. [C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\GenerateRefInfo.proj]
+MRefBuilder : warning : The program database (PDB) file associated with &#39;C:\Users\dahall\Documents\GitHubRepos\Vanara\Windows.Shell\bin\Release\net45\Vanara.Windows.Shell.dll&#39; is out of date.  Source context information is unavailable. [C:\Users\dahall\Documents\GitHubRepos\Vanara.wiki\Working\GenerateRefInfo.proj]
+  Loaded 6 assemblies for reflection and 1 dependency assemblies.
+  Source code location not found for Vanara.Collections.IEnumFromIndexer`1
+  Source code location not found for Vanara.Collections.IEnumFromNext`1
+  Source code location not found for Vanara.Collections.IEnumFromNext`1+TryGetNext
+  Source code location not found for Vanara.Drawing.BufferedPaintHandle
+  Source code location not found for Vanara.Extensions.Corners
+  Source code location not found for Vanara.Extensions.ListViewExtension
+  Source code location not found for Vanara.Extensions.ListViewGroupingSet`1
+  Source code location not found for Vanara.Extensions.MapPointExtension
+  Source code location not found for Vanara.Extensions.ProcessIntegrityLevel
+  Source code location not found for Vanara.InteropServices.CorrepsondingAction
+  Source code location not found for Vanara.InteropServices.CoTaskMemoryMethods
+  Source code location not found for Vanara.InteropServices.HGlobalMemoryMethods
+  Source code location not found for Vanara.InteropServices.IMemoryMethods
+  Source code location not found for Vanara.InteropServices.ISafeMemoryHandle
+  Source code location not found for Vanara.InteropServices.SafeAllocatedMemoryHandle
+  Source code location not found for Vanara.InteropServices.SafeMemoryHandleExt`1
+  Source code location not found for Vanara.InteropServices.StringListPackMethod
+  Source code location not found for Vanara.InteropServices.StrPtrAnsi
+  Source code location not found for Vanara.InteropServices.StrPtrAuto
+  Source code location not found for Vanara.InteropServices.StrPtrUni
+  Source code location not found for Vanara.PInvoke.ObjectTypeListLevel
+  Source code location not found for Vanara.PInvoke.OverlappedAsync
+  Source code location not found for Vanara.PInvoke.OverlappedAsync+OverlappedAsyncResult
+  Source code location not found for Vanara.PInvoke.PInvokeClient
+  Source code location not found for Vanara.PInvoke.PRECT
+  Source code location not found for Vanara.PInvoke.ResourceIdUni
+  Source code location not found for Vanara.PInvoke.ResourceType
+  Source code location not found for Vanara.PInvoke.SafeResourceId
+  Source code location not found for Vanara.Security.AccessControl.AccessControlHelper
+  Source code location not found for Vanara.Security.AccessControl.GenericProvider
+  Source code location not found for Vanara.Security.AccessControl.IAccessControlEditorDialogProvider
+  Source code location not found for Vanara.Security.AccessControl.PinnedAcl
+  Source code location not found for Vanara.Security.AccessControl.PinnedSid
+  Source code location not found for Vanara.Security.AccessControl.PrivilegeExtension
+  Source code location not found for Vanara.Security.AccessControl.SystemPrivilege
+  Source code location not found for Vanara.Windows.Forms.AccessControlEditorDialog
+  Source code location not found for Vanara.Windows.Forms.CollapsiblePanelBorderCondition
+  Source code location not found for Vanara.Windows.Forms.CollapsiblePanelHeaderState
+  Source code location not found for Vanara.Windows.Forms.ControlState
+  Source code location not found for Vanara.Windows.Forms.FolderBrowserDialogInitializedEventArgs
+  Source code location not found for Vanara.Windows.Forms.FolderBrowserDialogOptions
+  Source code location not found for Vanara.Windows.Forms.GlassExtenderProvider
+  Source code location not found for Vanara.Windows.Forms.IDrawingStyle`2
+  Source code location not found for Vanara.Windows.Forms.IEnableable
+  Source code location not found for Vanara.Windows.Forms.InputDialogItemAttribute
+  Source code location not found for Vanara.Windows.Forms.InvalidFolderEventArgs
+  Source code location not found for Vanara.Windows.Forms.IPAddressFieldChangedEventArgs
+  Source code location not found for Vanara.Windows.Forms.KnownFolders
+  Source code location not found for Vanara.Windows.Forms.ProgressBarState
+  Source code location not found for Vanara.Windows.Forms.RenderStyle
+  Source code location not found for Vanara.Windows.Forms.SecurityPageType
+  Source code location not found for Vanara.Windows.Forms.TaskDialogButton
+  Source code location not found for Vanara.Windows.Forms.TaskDialogButtonDisplay
+  Source code location not found for Vanara.Windows.Forms.TaskDialogCommonButtons
+  Source code location not found for Vanara.Windows.Forms.TaskDialogIcon
+  Source code location not found for Vanara.Windows.Forms.TaskDialogRadioButton
+  Source code location not found for Vanara.Windows.Forms.ThemedImageDraw
+  Source code location not found for Vanara.Windows.Forms.TranslateButtonStateDelegate
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspChildControlTypeAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspDataFieldAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspDataFieldsAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMethodPropertyAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcActionAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcActionSelectorAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcAreaAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcAreaMasterLocationFormatAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcAreaPartialViewLocationFormatAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcAreaViewLocationFormatAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcControllerAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcDisplayTemplateAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcEditorTemplateAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcMasterAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcMasterLocationFormatAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcModelTypeAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcPartialViewAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcPartialViewLocationFormatAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcSuppressViewErrorAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcTemplateAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcViewAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcViewComponentAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcViewComponentViewAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspMvcViewLocationFormatAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspRequiredAttributeAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AspTypePropertyAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AssertionConditionAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.AssertionConditionType
+  Source code location not found for Vanara.Windows.Forms.Annotations.AssertionMethodAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.BaseTypeRequiredAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.CanBeNullAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.CannotApplyEqualityOperatorAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.CollectionAccessAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.CollectionAccessType
+  Source code location not found for Vanara.Windows.Forms.Annotations.ContractAnnotationAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.HtmlAttributeValueAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.HtmlElementAttributesAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.ImplicitNotNullAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.ImplicitUseKindFlags
+  Source code location not found for Vanara.Windows.Forms.Annotations.ImplicitUseTargetFlags
+  Source code location not found for Vanara.Windows.Forms.Annotations.InstantHandleAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.InvokerParameterNameAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.ItemCanBeNullAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.ItemNotNullAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.LinqTunnelAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.LocalizationRequiredAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.MacroAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.MeansImplicitUseAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.MustUseReturnValueAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.NoEnumerationAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.NoReorder
+  Source code location not found for Vanara.Windows.Forms.Annotations.NotifyPropertyChangedInvocatorAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.NotNullAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.PathReferenceAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.ProvidesContextAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.PublicAPIAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.PureAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.RazorDirectiveAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.RazorHelperCommonAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.RazorImportNamespaceAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.RazorInjectionAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.RazorLayoutAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.RazorSectionAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.RazorWriteLiteralMethodAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.RazorWriteMethodAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.RazorWriteMethodParameterAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.RegexPatternAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.SourceTemplateAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.StringFormatMethodAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.TerminatesProgramAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.UsedImplicitlyAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.ValueProviderAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.XamlItemBindingOfItemsControlAttribute
+  Source code location not found for Vanara.Windows.Forms.Annotations.XamlItemsControlAttribute
+  Source code location not found for Vanara.Windows.Forms.Design.AttributedComponentDesigner`1
+  Source code location not found for Vanara.Windows.Forms.Design.AttributedComponentDesignerEx`1
+  Source code location not found for Vanara.Windows.Forms.Design.AttributedControlDesigner`1
+  Source code location not found for Vanara.Windows.Forms.Design.AttributedControlDesignerEx`1
+  Source code location not found for Vanara.Windows.Forms.Design.AttributedDesignerActionList
+  Source code location not found for Vanara.Windows.Forms.Design.AttributedParentControlDesigner`1
+  Source code location not found for Vanara.Windows.Forms.Design.AttributedParentControlDesignerEx`1
+  Source code location not found for Vanara.Windows.Forms.Design.ComponentDesignerExtension
+  Source code location not found for Vanara.Windows.Forms.Design.DesignerActionMethodAttribute
+  Source code location not found for Vanara.Windows.Forms.Design.DesignerActionPropertyAttribute
+  Source code location not found for Vanara.Windows.Forms.Design.DesignerVerbAttribute
+  Source code location not found for Vanara.Windows.Forms.Design.EditorServiceContext
+  Source code location not found for Vanara.Windows.Forms.Design.FlagEnumUIEditor`1
+  Source code location not found for Vanara.Windows.Forms.Design.FlagEnumUIEditor`1+FlagCheckedListBox
+  Source code location not found for Vanara.Windows.Forms.Design.FlagEnumUIEditor`1+FlagCheckedListBox+FlagCheckedListBoxItem
+  Source code location not found for Vanara.Windows.Forms.Design.IActionGetItem
+  Source code location not found for Vanara.Windows.Forms.Design.RedirectedDesignerPropertyAttribute
+  Source code location not found for Vanara.Windows.Forms.Design.ServiceProviderExtension
+  Source code location not found for Vanara.Windows.Forms.Design.TypedBehavior`1
+  Source code location not found for Vanara.Windows.Forms.Design.TypedDesignerActionList`2
+  Source code location not found for Vanara.Windows.Forms.Design.TypedGlyph`1
+  Source code location not found for Vanara.Windows.Shell.ExecutableType
+  Source code location not found for Vanara.Windows.Shell.FolderItemFilter
+  Source code location not found for Vanara.Windows.Shell.LibraryFolderFilter
+  Source code location not found for Vanara.Windows.Shell.LibraryViewTemplate
+  Source code location not found for Vanara.Windows.Shell.LinkResolution
+  Source code location not found for Vanara.Windows.Shell.PropertyDescriptionList
+  Source code location not found for Vanara.Windows.Shell.PropertyType
+  Source code location not found for Vanara.Windows.Shell.PropertyTypeList
+  Source code location not found for Vanara.Windows.Shell.ShellIconType
+  Source code location not found for Vanara.Windows.Shell.ShellItemAttribute
+  Source code location not found for Vanara.Windows.Shell.ShellItemComparison
+  Source code location not found for Vanara.Windows.Shell.ShellItemDisplayString
+  Source code location not found for Vanara.Windows.Shell.ShellItemGetImageOptions
+  Source code location not found for Vanara.Windows.Shell.ShellItemToolTipOptions
+    Last step completed in 01:05:30.9974
+</buildStep>
+<buildStep step="Canceled">
+
+SHFB: Error BE0064: BUILD CANCELLED BY USER
+
+</buildStep>
+</shfbBuild>
