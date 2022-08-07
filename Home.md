@@ -1,6 +1,8 @@
-Need some help using Vanara? Check the areas below or search within the Wiki.
+### Need some help using Vanara?
+* Search within the Wiki
+* Read through the [Unit Tests](https://github.com/dahall/Vanara/tree/master/UnitTests) for the library you're using for example code
+* Search through the code at the [WinClassicSamplesCS project](https://github.com/dahall/WinClassicSamplesCS)
 
-* [Version 2.x and 3.0 major changes](Version-2.x)
-* Using the libraries
+* Check the areas below
   * [Vanara.SystemServices](Using-Vanara.SystemServices)
   * [Vanara.Windows.Shell](Vanara.Windows.Shell)
