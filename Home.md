@@ -4,5 +4,7 @@
 * Search through the code at the [WinClassicSamplesCS project](https://github.com/dahall/WinClassicSamplesCS)
 
 * Check the areas below
-  * [Vanara.SystemServices](Using-Vanara.SystemServices)
-  * [Vanara.Windows.Shell](Vanara.Windows.Shell)
+  * [How to use <u>manual methods</u> for allocating, reading and writing to native memory](Manual-native-memory-extensions)
+  * [How to use <u>helper classes</u> for allocating, reading and writing to native memory](Native-memory-helper-classes)
+  * [Using Vanara.SystemServices](Using-Vanara.SystemServices)
+  * [Using Vanara.Windows.Shell](Vanara.Windows.Shell)
